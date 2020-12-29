@@ -110,7 +110,7 @@ Put this under your [layer_1]
 `OPTION ProcessOnlyFirstKeyboard`
 
 If there is more than one keyboard (e.g. laptop with USB keyboard attached),  
-Capsicain will process only the board that sends the first key stroke.  
+Capsicain will process only the board that sends the first key stroke (after startup or layer change).  
 Useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
 
 ## I want to move capsicain to the traybar
