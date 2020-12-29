@@ -67,7 +67,7 @@ press [ESC]+[C] (for scan**C**odes) for a list of all keys
 Or:
 1. Press [ESC]+[D] (for **D**ebug mode, capsicain console shows every key event)
 2. Tap the left Shift key
-3. The console shows `( 123 ms) [       `**LSHF**`v =1e 0] [M:0]       (0 ms) -- {Av #1}.`
+3. The console shows `( 123 ms)  [ `**LSHF**`v =2a 0]  [M:0]  (0 ms)  --  {LSHFv #1}.`
 4. -> key label for the left shift key is "LSHF"
 5. Press any key you want and you see its label
 
