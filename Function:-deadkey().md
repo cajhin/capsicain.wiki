@@ -42,6 +42,21 @@ COMBO deadkey-X  O []  >  altChar(153) # "match if deadkey X was set, O is press
 
 ## Chained deadkeys
 
+You can combine deadkeys to 'compose' several keys to one result.
+
+Example: Tap LCTRL, press F, Y, I  results in "for your info" :
+```
+COMBO  F [.... ..T.] > deadkey(F)
+COMBO deadkey-F Y [] > deadkey(Y)
+COMBO deadkey-Y I [] > sequence(f_o_r_SPACE_y_o_u_r_SPACE_i_n_f_o)
+```
+
+This is inelegant and not designed for intense use, but it works.  
+I don't need this myself. Start a discussion if you need this.
+
+A new keyword would be nicer for that like
+`COMPOSE F Y I [T...] > print("For your info")`
+
 
 ## Background
 
