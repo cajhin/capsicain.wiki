@@ -1,6 +1,6 @@
 Instead of a manual
 
-Work in progress (eternally)
+Work in progress (starting with Basics, and the latest features)
 
 
 [[Installation]]
@@ -14,3 +14,5 @@ Work in progress (eternally)
 [[Reference]]
 
 * [[Keyword: REWIRE]]
+* [[Function: deadkey()]]
+* [[Capsicain Virtual Keys]]
