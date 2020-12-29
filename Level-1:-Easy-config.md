@@ -4,7 +4,9 @@ Create a new file that replaces the default capsicain.ini
 
 Put a single line in there:
 
-`[layer_1]`
+`[LAYER_1]`
+
+(you can also write [layer_1], upper/lower case does not matter in the .ini).
 
 Check that capsicain starts up. It doesn't do anything since the config is empty.
 
@@ -155,4 +157,4 @@ Now you can switch between configurations with:
 
 The GLOBAL settings are independent of the layers.
 
-**You can configure up to nine independent layers ( [layer_1] ... [layer_9] ).
+**You can configure up to nine independent layers** ( [layer_1] ... [layer_9] )
