@@ -8,6 +8,7 @@
 - without [ ] brackets
 
 This is quite powerful; it sends one key that is modified with real modifiers.
+
 **Any keys that are down already will be released first, then restored after the moddedKey was sent**
 
 Detail: this sends
@@ -19,5 +20,6 @@ Detail: this sends
 1. "key down" for all keys that were released in step 1 (in no guaranteed order)
 
 ## Example
+
 Shift+F4 sends Ctrl-Alt-Delete but first releases the shift key
 `COMBO F4 [...&] > moddedKey( DEL + &.&. )`
