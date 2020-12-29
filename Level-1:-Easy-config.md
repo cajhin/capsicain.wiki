@@ -154,3 +154,5 @@ Now you can switch between configurations with:
 - [ESC]+[2] - in games
 
 The GLOBAL settings are independent of the layers.
+
+**You can configure up to nine independent layers ( [layer_1] ... [layer_9] ).
