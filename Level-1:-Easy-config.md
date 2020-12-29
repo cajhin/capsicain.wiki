@@ -112,3 +112,45 @@ Put this under your [layer_1]
 If there is more than one keyboard (e.g. laptop with USB keyboard attached),  
 Capsicain will process only the board that sends the first key stroke.  
 Useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
+
+## I want to move capsicain to the traybar
+
+I'm not a fan of the traybar, but here you go...
+
+Press [ESC]+[T] (for **T**ray)
+
+This toggles traybar <> taskbar icon
+
+To make this permanent, put this line ABOVE your [layer_1] :
+```
+GLOBAL StartInTraybar
+
+[layer_1]
+(...your config...)
+```
+
+**If you just want to get the console out of your face:**
+
+`GLOBAL StartMinimized`
+
+
+## I want two different configurations, for two apps / games
+
+Let's say you want to change CapsLock to "B" for Photoshop, and to "left control" for games.
+
+```
+GLOBAL StartMinimized
+
+[layer_1]
+REWIRE CAPS B
+
+[layer_2]
+REWIRE CAPS LCTRL
+```
+
+Now you can switch between configurations with:
+- [ESC]+[0] - disable all configurations, standard keys
+- [ESC]+[1] - in Photoshop
+- [ESC]+[2] - in games
+
+The GLOBAL settings are independent of the layers.
