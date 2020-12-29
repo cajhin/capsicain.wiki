@@ -22,4 +22,5 @@ Detail: this sends
 ## Example
 
 Shift+F4 sends Ctrl-Alt-Delete but first releases the shift key
+
 `COMBO F4 [...&] > moddedKey( DEL + &.&. )`
