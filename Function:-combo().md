@@ -13,7 +13,7 @@ Sends a sequence of
 Other modifiers are not touched.  
 This can be a problem when combo() is triggered by a real modifier; see [[Function: key()]]
 
-This function is a redundant, simplified version of moddedKey()
+This function is a redundant, simplified version of [[Function: moddedKey()]]
 
 ## Example
 
