@@ -13,6 +13,7 @@ Work in progress (starting with Basics, and the latest features)
 
 [[Reference]]
 
+* [[Modifier Strings]]
 * [[Keyword: REWIRE]]
 * [[Function: deadkey()]]
 * [[Capsicain Virtual Keys]]
