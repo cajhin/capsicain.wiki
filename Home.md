@@ -7,9 +7,8 @@ Work in progress (starting with Basics, and the latest features)
 
 [[Level 1: Easy config]]
 
-[[Level 2: Advanced]]
+Level 2: Advanced
 
-* [[.ini Rules]]
 * [[Complex Combos]]
 * [[Multiple Layers]]
 * [[Alternative Keyboard Layouts]]
@@ -21,6 +20,7 @@ Work in progress (starting with Basics, and the latest features)
 
 [[Reference]]
 
+* [[.ini Rules]]
 * [[Modifier Strings]]
 * [[Keyword: GLOBAL]]
 * [[Keyword: OPTION]]
