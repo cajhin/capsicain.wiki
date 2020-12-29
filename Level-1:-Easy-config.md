@@ -6,7 +6,7 @@ Put a single line in there:
 
 `[LAYER_1]`
 
-(you can also write [layer_1], upper/lower case does not matter in the .ini).
+(you can also write [layer_1], case never matters).
 
 Check that capsicain starts up. It doesn't do anything since the config is empty.
 
@@ -49,7 +49,7 @@ This happens regardless of any other key that may be pressed.
 
 ## How to find the labels for my keys
 
-The key labels that you put into the .ini are different from Autohotkey.
+The key labels that you put into the .ini are different from Autohotkey or TMK.
 
 The labels for "simple" keys are the same as what is printed on your keycaps
 
