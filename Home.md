@@ -29,6 +29,7 @@ Level 2: Advanced
 * [[Keyword: ALPHA_FROM, ALPHA_TO, ALPHA_END]]
 * [[Function: key()]]
 * [[Function: combo()]]
+* [[Function: comboNtimes()]]
 * [[Function: moddedKey()]]
 * [[Function: altChar()]]
 * [[Function: deadkey()]]
