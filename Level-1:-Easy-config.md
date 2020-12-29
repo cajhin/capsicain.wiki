@@ -27,7 +27,7 @@ Put this in your capsicain.ini:
 OPTION FlipAltWinOnAppleKeyboards 
 ```
 
-## How to remap the A key to F
+## How to remap the A key to F (remap any real key)
 
 Below [layer_1], add
 
