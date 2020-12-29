@@ -8,14 +8,35 @@ Put a single line in there:
 
 Check that capsicain starts up. It doesn't do anything since the config is empty.
 
+## How to fix an Apple keyboard
+
+The main problem with Apple keyboards is that the [Win] and [Alt] keys are reversed.
+
+Simply press [ESC]+[W] (for **W**in key) to flip the keys. Done.
+
+Note that this will only work for keyboards with an Apple vendor code. It works on mine. Open an issue if it doesn't work on yours.
+
+If you have a PC laptop with an attached Apple keyboard, the keys on the laptop will NOT be flipped. 
+
+**Cool. I want this always on**
+
+Put this in your capsicain.ini:
+
+```
+[layer_1]
+OPTION FlipAltWinOnAppleKeyboards 
+```
 
 ## How to remap the A key to F
 
 Below [layer_1], add
 
-`REWIRE A F`
+```
+[layer_1]
+REWIRE A F
+```
 
-Reload the config with [ESC]+[R] (or close and start capsicain)
+Save, and Reload the config with [ESC]+[R] (or close and start capsicain)
 
 Now, if you press the [A] key, you get an F.
 
@@ -40,7 +61,11 @@ For example, Windows translates the [;] key to "Ö" on a German keyboard - but i
 
 **To see the label for a key**
 
-1. Press [ESC]+[D] (Debug mode, capsicain console shows every key event)
+Either:  
+press [ESC]+[C] (for scan**C**odes) for a list of all keys
+
+Or:
+1. Press [ESC]+[D] (for **D**ebug mode, capsicain console shows every key event)
 2. Tap [A]
 3. The console shows `( 123 ms) [       `**A**`v =1e 0] [M:0]       (0 ms) -- {Av #1}.`
 4. -> key label is "A"
@@ -69,7 +94,21 @@ Logitech media buttons like "Volume+" send 'special' USB codes, not key events.
 ## How to stop capsicain
 
 Ways to get your normal keyboard back:
+- tap [ESC] if you are stuck (this will do a soft reset of the keyboard state)
 - close the capsicain window
-- press [ESC]+[X] to close (useful if you are in a game and don't see the desktop)
-- press [ESC]+[0] for layer 0. Press [ESC]+[1] to activate your config again.
+- press [ESC]+[X] to e**X**it (useful if you are in a game and don't see the desktop)
+- press [ESC]+[0] for layer 0 (capsicain disabled). Press [ESC]+[1] to activate your layer_1 config again.
 
+## I forgot the [ESC] command keys
+
+Press [ESC]+[H] (for **H**elp for a list of all capsicain ESC commands
+
+## I have two keyboards. I want to mess only with one of them.
+
+Put this under your [layer_1]
+
+`OPTION ProcessOnlyFirstKeyboard`
+
+If there is more than one keyboard (e.g. laptop with USB keyboard attached),  
+Capsicain will process only the board that sends the first key stroke.  
+Useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
