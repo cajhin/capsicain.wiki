@@ -16,7 +16,8 @@ Level 2: Advanced
 * [[User/Password]]
 * [[Combine with AutoHotKey]]
 * [[Define special/accented characters]]
-* [[Level 3: Developer]]
+
+[[Level 3: Developer]]
 
 [[Reference]]
 
