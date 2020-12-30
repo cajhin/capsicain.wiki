@@ -1,10 +1,10 @@
-# Function deadkey
+# deadkey ( keyLabel )
 
-`deadkey( KeyLabel )` sets the active deadkey to 'KeyLabel', which can alter the following key, IF there is a combo for it.
+`KeyLabel` : any valid label for a physical key.
 
-KeyLabel: any valid label for a physical key.
+This sets the active deadkey to 'KeyLabel', which can alter the following key, IF there is a combo for it.
 
-Setting the deadkey has zero effect, unless there is a matching COMBO that looks for that deadkey.
+Setting the deadkey has zero effect, unless there is a matching COMBO that looks for that deadkey. The key X and the deadkey X are separate things. Deadkeys simply reuse the existing labels so you don't have to define your own.  
 
 A matching combo must start with `COMBO deadkey-KeyLabel`
 
@@ -77,6 +77,6 @@ Any characters that you type often as part of words must be either plain key or 
 
 Characters for French I put on 'tapped Alt, deadkey, baseCharacter'. It's a bit slow but I don't write French often or fluently anyway.
 
-Characters that I need only occasionally so I can greet my Brazilian and Swedish colleagues properly (Holá Niña and Øle)  
-I move out of the way to 'tapped Alt + Shift + deadkey, base Character, so I don't trigger anything if I hit the wrong deadkey.  
+Characters that I need only occasionally so I can greet my Brazilian and Swedish colleagues properly (Holá Niña and Øle),  
+I move those out of the way to 'tapped Alt, Shift + deadkey, base Character, so I don't trigger anything if I hit the wrong deadkey.  
 I haven't used this for long, but happy so far.
