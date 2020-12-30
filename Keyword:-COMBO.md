@@ -1,4 +1,4 @@
-`COMBO key [modstring] > function()`
+`COMBO keyLabel [modstring] > function()`
 
 _or_
 
