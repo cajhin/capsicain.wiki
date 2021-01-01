@@ -124,10 +124,21 @@ Logitech media buttons like "Volume+" send 'special' USB codes, not key events.
 ## How to stop capsicain
 
 Ways to get your normal keyboard back:
-- tap [ESC]+Backspace if you are stuck (this will do a soft reset of the keyboard state)
+- press [ESC]+Backspace if something is stuck (this will do a soft reset of the keyboard state)
 - press [ESC]+[0] for layer 0 (capsicain disabled). Press [ESC]+[1] to activate your layer_1 config again.
 - close the capsicain window. Now you have 100% your normal keyboard.
 - press [ESC]+[X] to e**X**it (useful if you are in a game and don't see the desktop)
+
+**Define an 'ON/OFF' key**
+
+Put this in your .ini:
+
+`GLOBAL capsicainOnOffKey SCRLOCK `
+
+Now you can tap the ScrollLock key to turn capsicain on and off.  
+The ScrollLock LED lights up when capsicain is off.
+
+You can also define any other key like F12 (but careful, using the Enter key will obviously cause trouble).
 
 ## I forgot the [ESC] command keys
 
