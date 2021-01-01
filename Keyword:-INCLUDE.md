@@ -12,6 +12,12 @@ OPTION X
 REWIRE 1 A
 REWIRE 2 A
 COMBO xxx
+
+[layer_2]
+OPTION Y
+REWIRE 1 A
+REWIRE 2 A
+
 ```
 
 **With INCLUDE**
@@ -21,6 +27,10 @@ COMBO xxx
 OPTION X
 INCLUDE my_rewire
 COMBO xxx
+
+[layer_2]
+OPTION Y
+INCLUDE my_rewire
 
 [my_rewire]
 REWIRE 1 A
