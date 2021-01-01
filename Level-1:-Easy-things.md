@@ -55,7 +55,8 @@ The labels for "simple" keys are the same as what is printed on your keycaps
 
 `A B C ... Y Z  1 2 3 ... 9 0 , . `
 
-These labels are obvious only on US-English keyboards:  
+**These labels are obvious only on US-English keyboards**
+
 `/ ; ' \ [ ] - = `
 
 If you use an international keyboard layout, this is a bit confusing.  
