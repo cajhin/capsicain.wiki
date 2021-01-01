@@ -1,22 +1,26 @@
-# combo (modifier + keyLabel)
+# combo (keyLabel1 + keyLabel2)
 
-`modifier` : any one real or virtual modifier (LSHF, MOD9, ...)
-
-`keyLabel` : any one real or virtual key (not a modifier, that makes no sense)
+`keyLabel` : any real key (LSHF, F1, A, ...)  
+Using virtual keys makes no sense since they will not be sent out.
 
 Sends a sequence of 
-1. modifier down
-1. key down
-1. key up
-1. modifier up
+1. key1 down
+1. key2 down
+1. key2 up
+1. key1 up
 
-Other modifiers are not touched.  
-This can be a problem when combo() is triggered by a real modifier; see [[Function: key()]]
+Pressed keys are not touched.  
+This can be a problem when combo() is triggered by a real modifier; see [[Function: key()]] for explanation.
 
-This function is a redundant, simplified version of [[Function: moddedKey()]]
+In comparison to [[Function: moddedKey()]]:  
+combo() can deal with only one modifier, but it can also create combos with non-modifiers (e.g. I use F14+C to tell AHK to start the Calculator)
 
 ## Example
 
 On MOD9+N, send Ctrl+Left
 
 `COMBO N [...& .... ....] > combo(LCtrl+Left)`
+
+On MOD11+C, send F14+C
+
+`COMBO C [.&.. .... ....] > combo(F14+C)`
