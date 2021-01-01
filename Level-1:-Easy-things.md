@@ -88,8 +88,9 @@ For example, Windows translates the [;] key to "Ö" on a German keyboard - but i
 
 **Only on Korean boards**
 
-`Hanja` = `LANG2`
-`Han/Yeong` = `LANG1`
+"Hanja" = `LANG2`
+
+"Han/Yeong" = `LANG1`
 
 These keys are special. They send no "key down", only a "key up" (or the other way around?).
 
