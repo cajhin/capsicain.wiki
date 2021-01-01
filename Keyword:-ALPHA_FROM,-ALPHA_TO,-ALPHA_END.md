@@ -60,7 +60,7 @@ Alpha map is processed *after the COMBO rules*
 - When a COMBO matches, the alpha map is skipped
 - Combos evaluate the original (or rewired) key, not the result of the alpha map
 
-This has impact on how your own shortcuts work. 
+Your own shortcut keys always stay the same, regardless of your alpha map.
 
 **OPTION LcontrolLwinBlocksAlphaMapping**
 
