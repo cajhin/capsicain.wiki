@@ -51,7 +51,7 @@ This happens regardless of any other key that may be pressed.
 
 The key labels that you put into the .ini are different from Autohotkey or TMK.
 
-The labels for "simple" keys are the same as what is printed on your keycaps
+**Simple keys**
 
 ```
 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
@@ -81,6 +81,19 @@ For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift k
 
 If you use an international keyboard layout, this is a bit confusing.  
 For example, Windows translates the [;] key to "Ö" on a German keyboard - but it is still the [;] key!
+
+**Only on ISO (Euro) boards**
+
+`L\` is the 'left backslash key', between Left Shift and Z.
+
+**Only on Korean boards**
+
+`Hanja` = `LANG2`
+`Han/Yeong` = `LANG1`
+
+These keys are special. They send no "key down", only a "key up" (or the other way around?).
+
+If you need a special feature for these keys, open a ticket.
 
 **I cannot find the label for my special key**
 
