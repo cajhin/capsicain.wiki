@@ -131,14 +131,13 @@ Ways to get your normal keyboard back:
 
 **Define an 'ON/OFF' key**
 
-Put this in your .ini:
-
-`GLOBAL capsicainOnOffKey SCRLOCK `
+Put this in your .ini: `GLOBAL capsicainOnOffKey SCRLOCK `
 
 Now you can tap the ScrollLock key to turn capsicain on and off.  
-The ScrollLock LED lights up when capsicain is off.
+The ScrollLock LED lights up when capsicain is off.  
+[ESC] commands will _not_ work when capsicain is turned off.
 
-You can also define any other key like F12 (but careful, using the Enter key will obviously cause trouble).
+You can use any other key like F12 instead of SCRLOCK (but careful, using the Enter key will obviously cause trouble).
 
 ## I forgot the [ESC] command keys
 
