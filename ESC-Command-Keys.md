@@ -12,7 +12,9 @@ To trigger a shortcut:
 
 Press [ESC]+[H] for an up-to-date list of commands.
 
-(Maybe outdated) List of current ESC commands
+## List of current ESC commands
+
+(Maybe outdated) 
 
 [H] Help
 
