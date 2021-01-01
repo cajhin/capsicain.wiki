@@ -80,7 +80,7 @@ Make sure you right-click into the console after copying.
 
 **Common key labels**
 
- `SPACE RET BSP INS DEL TAB CAPS LSHF LCTRL LWIN LALT RSHF RCTRL RWIN RALT F1..F12 
+ `SPACE RET BSP INS DEL TAB CAPS LSHF LCTRL LWIN LALT RSHF RCTRL RWIN RALT F1..F12 `
 
 For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
 
