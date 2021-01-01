@@ -19,7 +19,7 @@ Level 2: Advanced
 
 [[Level 3: Developer]]
 
-[[Reference]]
+**Reference**
 
 * [[.ini Rules]]
 * [[Modifier Strings]]
