@@ -24,6 +24,7 @@ Level 2: Advanced
 * [[.ini Rules]]
 * [[Modifier Strings]]
 * [[Keyword: GLOBAL]]
+* [[Keyword: INCLUDE]]
 * [[Keyword: OPTION]]
 * [[Keyword: REWIRE]]
 * [[Keyword: COMBO]]
