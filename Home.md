@@ -5,9 +5,9 @@ Work in progress (starting with Basics, and the latest features)
 
 [[Installation]]
 
-[[Level 1: Easy config]]
+[[Level 1: Easy things]]
 
-Level 2: Advanced
+**Level 2: Advanced**
 
 * [[Complex Combos]]
 * [[Multiple Layers]]
