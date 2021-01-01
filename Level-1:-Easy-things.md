@@ -55,6 +55,13 @@ The labels for "simple" keys are the same as what is printed on your keycaps
 
 `A B C ... Y Z  1 2 3 ... 9 0 , . `
 
+**Common key labels**
+
+ `SPACE RET BSP INS DEL TAB CAPS LSHF LCTRL LWIN LALT RSHF RCTRL RWIN RALT F1..F12 `
+
+For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
+
+
 **These labels are obvious only on US-English keyboards**
 
 `/ ; ' \ [ ] - = `
@@ -76,13 +83,6 @@ Or:
 
 **! Be Careful** if you select something in the console, this will freeze the console, and all keyboard input.  
 Make sure you right-click into the console after copying.
-
-
-**Common key labels**
-
- `SPACE RET BSP INS DEL TAB CAPS LSHF LCTRL LWIN LALT RSHF RCTRL RWIN RALT F1..F12 `
-
-For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
 
 
 **Nothing happens for some keys?**
