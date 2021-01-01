@@ -44,15 +44,15 @@ AHK is started if:
 1. `AutoHotkey.exe` exists in the same folder as `capsicain.exe`
 1. AutoHotkey.exe is not already running
 
-## GLOBAL capsicainEnableDisableKey {KeyLabel}
+## GLOBAL capsicainOnOffKey {KeyLabel}
 
-If a plain key is defined, it will toggle the disabled state.
+If a plain key is defined, it will toggle the ON/OFF state.
 
-While disabled, capsicain does nothing except listen for the enableDisable key; even ESC combos will not work.
+While OFF, capsicain does nothing except listen for the onOff key; even ESC combos will not work.
 
 The key event is forwarded to Windows.
 
-**Note** `SCRLOCK` is a nice key for disabling capsicain, because
+**Note** `SCRLOCK` is a nice key for turning off capsicain, because
 - it is rather useless (toggling the ScrollLock state on doesn't do anything in Win10 ?)
-- the "capsicain disabled" state is indicated by the ScrollLock LED
+- the "Capsicain OFF" state is indicated by the ScrollLock LED
 
