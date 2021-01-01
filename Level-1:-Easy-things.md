@@ -169,8 +169,6 @@ GLOBAL StartInTraybar
 Let's say you want to change CapsLock to "B" for Photoshop, and to "left control" for games.
 
 ```
-GLOBAL StartMinimized
-
 [layer_1]
 REWIRE CAPS B
 
