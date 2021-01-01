@@ -53,11 +53,24 @@ The key labels that you put into the .ini are different from Autohotkey or TMK.
 
 The labels for "simple" keys are the same as what is printed on your keycaps
 
-`A B C ... Y Z  1 2 3 ... 9 0 , . `
+```
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
+1 2 3 4 5 6 7 8 9 0 
+, . 
+F1 F2 F3 .... F23
+```
 
-**Common key labels**
+**Modifier and Control key labels**
 
- `SPACE RET BSP INS DEL TAB CAPS LSHF LCTRL LWIN LALT RSHF RCTRL RWIN RALT F1..F12 `
+```
+LSHF LCTRL LWIN LALT 
+RSHF RCTRL RWIN RALT 
+SPACE RET BSP TAB CAPS 
+UP DOWN LEFT RIGHT
+INS DEL HOME END PGUP PGDOWN
+(Numpad keys:) NP0 ... NP9 NP* NP/ NP+ NP-
+NUMLOCK SCRLOCK PAUSE
+```
 
 For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
 
@@ -69,7 +82,7 @@ For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift k
 If you use an international keyboard layout, this is a bit confusing.  
 For example, Windows translates the [;] key to "Ö" on a German keyboard - but it is still the [;] key!
 
-**To see the label for a key**
+**I cannot find the label for my special key**
 
 Either:  
 press [ESC]+[C] (for scan**C**odes) for a list of all keys
