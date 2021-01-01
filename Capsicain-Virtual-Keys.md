@@ -61,3 +61,5 @@ They are used by Capsicain internally, to trigger certain events.
 - DEADKEY : the next key will be used to set the modifierState.activeDeadkey
 - TEMPRELEASEKEYS : break all keys that have been sent, and remember them
 - TEMPRESTOREKEYS : make all keys that have been down before TEMPRELEASEKEYS
+- LAYERSWITCH: the next key will switch to layer (next key)
+- LAYERPREVIOUS: switch back to the previous layer
