@@ -35,5 +35,7 @@ Work in progress (starting with Basics, and the latest features)
 * [[Function: moddedKey()]]
 * [[Function: altChar()]]
 * [[Function: deadkey()]]
+* [[Function: layerSwitch()]]
+* [[Function: layerPrevious()]]
 * [[Capsicain Virtual Keys]]
 * [[ESC Command Keys]]
