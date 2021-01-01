@@ -1,6 +1,6 @@
 # INCLUDE keyword
 
-INCLUDE _another_section_ will replace the INCLUDE line with the content of _another_section_
+`INCLUDE another_section` will replace the INCLUDE line with the content of _another_section_
 
 These two .ini files result in the exact same configuration:
 
