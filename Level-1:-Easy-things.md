@@ -124,10 +124,10 @@ Logitech media buttons like "Volume+" send 'special' USB codes, not key events.
 ## How to stop capsicain
 
 Ways to get your normal keyboard back:
-- tap [ESC] if you are stuck (this will do a soft reset of the keyboard state)
-- close the capsicain window
-- press [ESC]+[X] to e**X**it (useful if you are in a game and don't see the desktop)
+- tap [ESC]+Backspace if you are stuck (this will do a soft reset of the keyboard state)
 - press [ESC]+[0] for layer 0 (capsicain disabled). Press [ESC]+[1] to activate your layer_1 config again.
+- close the capsicain window. Now you have 100% your normal keyboard.
+- press [ESC]+[X] to e**X**it (useful if you are in a game and don't see the desktop)
 
 ## I forgot the [ESC] command keys
 
