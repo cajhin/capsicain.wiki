@@ -163,6 +163,7 @@ GLOBAL StartInTraybar
 
 `GLOBAL StartMinimized`
 
+Note: the GLOBAL settings are always valid for all layers.
 
 ## I want two different configurations, for two apps / games
 
@@ -180,7 +181,5 @@ Now you can switch between configurations with:
 - [ESC]+[0] - disable all configurations, standard keys
 - [ESC]+[1] - in Photoshop
 - [ESC]+[2] - in games
-
-The GLOBAL settings are independent of the layers.
 
 **You can configure up to nine independent layers** ( [layer_1] ... [layer_9] )
