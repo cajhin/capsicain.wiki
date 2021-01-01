@@ -6,11 +6,11 @@ _or_
 
 `deadkey-DK` : optional. DK: any real key label. See [[Function: deadkey()]]
 
-`keyLabel` : any real key. (New in v70: real modifiers are now possible, too)
+`keyLabel` : any key. (New in v70: real modifiers are now possible, too)
 
 `modstring` : see [[Modifier Strings]]
 
-`function` : any function like key() or altChar() 
+`function` : any function like [[Function: key()]] or [[Function: altChar()]]
 
 Use keyword `COMBO` to define anything beyond simple key A>B mappings.
 
@@ -26,5 +26,13 @@ If the key matches the combo, the function() is triggered.
 No other combos or alpha mappings will be evaluated.
 
 # Examples
+
+MOD9 + J (with MOD10-12 up) results in cursor left :
+
+`COMBO  J   [^^^& .... ....] > key(LEFT)`
+
+Only when the deadkey "C" is active, and both Shift are up, then e results in ê :
+
+`COMBO deadkey-C  E [...^ ...^] > altChar(0234)  # AltGr 0234 = ê`
 
 See the file capsicain.example.ini and capsicain.cajhin.ini for a ton of examples.
