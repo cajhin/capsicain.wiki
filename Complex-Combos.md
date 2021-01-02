@@ -1,8 +1,8 @@
 # Deep Water Starts Here
 
-I was a bit scared to write this chapter. Defining Combos is the heart of Capsicain, powerful, flexible, and a bit complex.
+Defining Combos is the heart of Capsicain, powerful, flexible, and a bit complex.
 
-Below I will describe how my own 'King configuration' works. I've been using and refining this configuration for 15 years; I wrote Capsicain with it; I'm writing this paragraph with it. I can recommend it.
+Below, I will describe how my own 'King configuration' works. I've been using and refining this configuration for 15 years; I wrote Capsicain with it; I'm writing this paragraph with it. I can recommend it.
 
 Let's do an awesome thing: map CapsLock + I J K L to the cursor keys.
 
@@ -28,7 +28,8 @@ RALT    MOD12
 ```
 
 **Notes**
-- rewiring keys to MODx removes a bunch of complications. Windows never sees the MODs, and there can be no conflicts with existing shortcuts that Windows defines. If you don't rewire LWIN, tapping LWIN will open the start menu.
+- rewiring keys to MODx removes a bunch of complications. Windows never sees the MODs, and there can be no conflicts with existing shortcuts that Windows defines. 
+- If you don't rewire LWIN, tapping LWIN will open the start menu.
 - Don't rewire Shift and Control. Those are used for a *lot* of standard Windows combos, and you don't want to deal with all of them.
 - The CapsLock key is in an excellent position on the home row, this is a great modifier for touch typists.
 
@@ -82,6 +83,42 @@ It is easy to come up with ideas for funky 100 combos, but they will be useless 
 
 Warning: learning new combos, then changing them and re-learn the new combos, is a pain in the finger. Think twice before you define your own setup. I can recommend my own 'CapsLock' layer for cursor control, this one has been battle tested daily for many years.
 
-## Other COMBO rules
+## More COMBO power
 
 The `COMBO` keyword is a powerful one. It is the only one that can trigger functions(). See the Reference section for what functions exist and what they do.
+
+## COMBO order
+
+COMBOs are evaluated in the order they appear in the ini. The first rule wins.
+
+This is a bad config, because both Control+[1] and Shift+Control+[1] will produce F1:  
+```
+COMBO 1 [&.]  > key (F1)
+COMBO 1 [&&]  > key (F11)
+```
+
+Two ways to fix it:
+
+1) put the more specific combo first. This can be difficult to maintain with big configs.
+```
+COMBO 1 [&&]  > key (F11)
+COMBO 1 [&.]  > key (F1)
+```
+2) explicitly define "when Control is down, and Shift is NOT down"
+```
+COMBO 1 [&^]  > key (F1)
+COMBO 1 [&&]  > key (F11)
+```
+
+## Release real modifiers
+
+When you define a combo with a real modifier like "Control + J = Left", you have a problem with the Control key.
+
+1. you define `COMBO J [&.] > key (Left)
+1. you press Control. There is no rule for that, so Capsicain sends Control-Down to Windows
+1. you press J. Your Combo matches. Capsicain sends "Left down" to Windows
+1. Windows sees "Control down, Left down" and jumps one word to the left (if you're in a text editor).
+
+Workarounds:
+- Use a combo with a virtual modifier instead
+- instead of key(), use [[Function: moddedKey()]]. This function will send "Control Up", then any modifiers you define, then the key, then "Control Down" to restore the correct state in Windows. 
