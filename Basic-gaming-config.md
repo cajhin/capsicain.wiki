@@ -50,6 +50,6 @@ Note: you could use the plain, unmodified F11/F12 keys to switch, with `COMBO F1
 
 ## Debug mode
 
-Debug output is toggled with ESC+D. It takes about a millisecond to print a line for each key event, so if you're ultra serious about your input lag, turn debugging off as soon as your config works.
+Debug output is toggled with ESC+D. It takes about a millisecond to print a line for each key event, so if you're ultra serious about your input lag, turn debugging off before you enter the World championship finals.
 
 
