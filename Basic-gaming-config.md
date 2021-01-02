@@ -26,5 +26,8 @@ The `GLOBAL` line lets you turn capsicain on and off with the ScrollLock key. Se
 
 You can always press ESC+0 to disable, and ESC+1 to enable.
 
+## Debug mode
+
+Debug output is toggled with ESC+D. It takes about a millisecond to print a line for each key event, so if you're hyper serious about your input lag, turn debugging off.
 
 
