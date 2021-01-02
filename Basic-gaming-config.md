@@ -36,20 +36,20 @@ You can always switch to a layer with ESC + 1..9, without specifying anything.
 ```
 [layer_1]
 OPTION layerName Regular_keyboard
-COMBO F2  [..&.] > layerSwitch(2)
-COMBO F3  [..&.] > layerSwitch(3)
+COMBO F2  [&.] > layerSwitch(2)
+COMBO F3  [&.] > layerSwitch(3)
 
 [layer_2]
 OPTION layerName Witcher3
 REWIRE Space T
-COMBO F1  [..&.] > layerSwitch(1)
-COMBO F3  [..&.] > layerSwitch(3)
+COMBO F1  [&.] > layerSwitch(1)
+COMBO F3  [&.] > layerSwitch(3)
 
 [layer_3]
 OPTION layerName RDR2
 REWIRE Space LCtrl
-COMBO F1  [..&.] > layerSwitch(1)
-COMBO F2  [..&.] > layerSwitch(2)
+COMBO F1  [&.] > layerSwitch(1)
+COMBO F2  [&.] > layerSwitch(2)
 ```
 
 Note: you could use the plain, unmodified F1-F3 keys to switch, with `COMBO F1  [] > layerSwitch(1)`, but then you no longer have a working F1 key.
@@ -57,6 +57,17 @@ Note: you could use the plain, unmodified F1-F3 keys to switch, with `COMBO F1  
 Also: beware of accidental layer changes (like: hit Escape, accidentally hit F1, too, suddenly all your Spaces turn into Controls). This will really mess with your head until you understand what just happened.
 
 Note: this example uses a "normal keyboard" layer_1 instead of an ON/OFF key. This allows you to define nice shortcuts outside of games.
+
+`[&.]` is a [[Modifier Strings]], an advanced topic.
+
+A quick first summary is:
+```
+[]  stands for 'I don't care about modifiers
+[&] stands for 'and Left Shift is down'
+[&.] 'and Left Control is down'
+[&..] 'and Left Win is down'
+[&...] 'and Left Alt is down'
+```
 
 ## Debug mode
 
