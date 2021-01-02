@@ -10,25 +10,6 @@ Put a single line in there:
 
 Check that capsicain starts up. It doesn't do anything since the config is empty.
 
-## How to fix an Apple keyboard
-
-The main problem with Apple keyboards is that the [Win] and [Alt] keys are reversed.
-
-Simply press [ESC]+[W] (for **W**in key) to flip the keys. Done.
-
-Note that this will only work for keyboards with an Apple vendor code. It works on mine. Open an issue if it doesn't work on yours.
-
-If you have a PC laptop with an attached Apple keyboard, the keys on the laptop will NOT be flipped. 
-
-**Cool. I want this always on**
-
-Put this in your capsicain.ini:
-
-```
-[layer_1]
-OPTION FlipAltWinOnAppleKeyboards 
-```
-
 ## How to remap the A key to F (remap any real key)
 
 Below [layer_1], add
@@ -45,80 +26,6 @@ Now, if you press the [A] key, you get an F.
 This is a hard, unconditional rule. This happens always and in every app / game / virtual machine.
 
 This happens regardless of any other key that may be pressed.
-
-
-## How to find the labels for my keys
-
-The key labels that you put into the .ini are different from Autohotkey or TMK.
-
-**Simple keys**
-
-```
-A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
-1 2 3 4 5 6 7 8 9 0 
-, . 
-F1 F2 F3 .... F23
-```
-
-**Modifier and Control key labels**
-
-```
-LSHF LCTRL LWIN LALT 
-RSHF RCTRL RWIN RALT 
-SPACE RET BSP TAB CAPS 
-UP DOWN LEFT RIGHT
-INS DEL HOME END PGUP PGDOWN
-(Numpad keys:) NP0 ... NP9 NP* NP/ NP+ NP-
-NUMLOCK SCRLOCK PAUSE
-```
-
-For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
-
-
-**These labels are obvious only on US-English keyboards**
-
-`/ ; ' \ [ ] - = `
-
-If you use an international keyboard layout, this is a bit confusing.  
-For example, Windows translates the [;] key to "Ö" on a German keyboard - but it is still the [;] key!
-
-**Only on ISO (Euro) boards**
-
-`L\` is the 'left backslash key', between Left Shift and Z.
-
-**Only on Korean boards**
-
-"Hanja" = `LANG2`
-
-"Han/Yeong" = `LANG1`
-
-These keys are special. They send no "key down", only a "key up" (or the other way around?).
-
-If you need a special feature for these keys, open a ticket.
-
-**I cannot find the label for my special key**
-
-Either:  
-press [ESC]+[C] (for scan**C**odes) for a list of all keys
-
-Or:
-1. Press [ESC]+[D] (for **D**ebug mode, capsicain console shows every key event)
-2. Tap the left Shift key
-3. The console shows `( 123 ms)  [ `**LSHF**`v =2a 0]  [M:0]  (0 ms)  --  {LSHFv #1}.`
-4. -> key label for the left shift key is "LSHF"
-5. Press any key you want and you see its label
-
-**! Be Careful** if you select something in the console, this will freeze the console, and all keyboard input.  
-Make sure you right-click into the console after copying.
-
-
-**Nothing happens for some keys?**
-
-Not all keys send out a key code. In that case, you cannot do anything with it.
-
-For example, [Fn] is often handled by the keyboard.
-
-Logitech media buttons like "Volume+" send 'special' USB codes, not key events.
 
 
 ## How to stop capsicain
