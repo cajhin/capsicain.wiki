@@ -5,7 +5,13 @@ Work in progress (starting with Basics, and the latest features)
 
 [[Installation]]
 
-[[Level 1: Easy things]]
+**Level 1: Easy things**
+
+[[Basics]]
+
+[[Apple keyboards]]
+
+[[How to find the Key Labels]]
 
 **Level 2: Advanced**
 
