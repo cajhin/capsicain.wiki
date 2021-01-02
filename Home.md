@@ -13,7 +13,7 @@ Work in progress (starting with Basics, and the latest features)
 
 * [[How to find the Key Labels]]
 
-* Basic gaming config 
+* [[Basic gaming config]] 
 
 **Level 2: Advanced**
 
