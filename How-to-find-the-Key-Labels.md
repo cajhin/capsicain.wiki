@@ -68,6 +68,8 @@ Some unusual keys have a label like `0x1F` (0x + the raw scancode).
 
 Not all keys send out a key code. In that case, you cannot do anything with it.
 
+When you press the key, and no new line shows up in the debug output, that key is invisible to the keyboard driver.
+
 For example, [Fn] is often handled by the keyboard.
 
 Logitech media buttons like "Volume+" send 'special' USB codes, not key events.
