@@ -21,7 +21,7 @@ Work in progress (starting with Basics, and the latest features)
 * [[Multiple Layers]]
 * [[Alternative Keyboard Layouts]]
 * [[Macros]]
-* [[User/Password]]
+* [[User and Password macros]]
 * [[Combine with AutoHotKey]]
 * [[Define special/accented characters]]
 
