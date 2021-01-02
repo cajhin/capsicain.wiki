@@ -24,6 +24,7 @@ Work in progress (starting with Basics, and the latest features)
 * [[User and Password macros]]
 * [[Combine with AutoHotKey]]
 * [[Define special/accented characters]]
+* Get the [[Latest version]]
 
 [[Level 3: Developer]]
 
