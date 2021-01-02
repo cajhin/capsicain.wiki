@@ -86,7 +86,7 @@ COMBO  K   [^^^& .... ....] > key(DOWN)
 
 **Notes**
 - With ^^^& I explicitly define that this matches only when the CapsLock key is the only virtual modifier. This lets me define additional combos like MOD9+MOD10+J
-- The 8 real modifiers are undefined, so the combo matches regardless of the state of Shift/Control/Win. Therefore, Shift+MOD9+J will result in Shift+Left. This is important, because Shift-Cursor selects and Control-Cursor jumps one word. Win-Cursor is nice, too. (learned just now: Alt+left/right is FireFox page back / forward)
+- The 8 real modifiers are undefined, so the combo matches regardless of the state of Shift/Control/Win/Alt. Therefore, Shift+MOD9+J will result in Shift+Left. This is important, because Shift-Cursor selects. Win-Cursor is nice, too. (learned just now: Alt+left/right is FireFox page back / forward)
 
 ## Step 5: Learn the new combos
 
@@ -96,7 +96,15 @@ Do not underestimate this step. It takes a hundred times until your fingers lear
 
 It is easy to come up with ideas for funky 100 combos, but they will be useless until you have learned them. My approach was to start with a rather small set of combos (maybe 10), and expand as I learn them.
 
-Warning: learning new combos, then changing them and re-learn the new combos, is a pain in the finger. Think twice before you define your own setup. I can recommend my own 'CapsLock' layer for cursor control, this one has been battle tested daily for many years.
+Warning: learning new combos, then changing them and re-learn the new combos, is a pain in the finger. Think twice before you define your own setup. 
+
+I can recommend my own 'CapsLock' layer for cursor control, this one has been battle tested daily for many years.  
+It defines all other cursor keys like home/end/pageUp/backspace/delete.  
+It also defines A/S/D/F = Undo/Cut/Copy/Paste (very nice to have).
+
+The result is that I can do complex text edits with lots of moving around, marking, cutting, pasting - and all I do is keep CapsLock pressed, while my hands never move and the fingers go TaTaTaTaTa doing 5 edit operations per second.
+
+Truth be told, I've never seen anyone write or edit C/Java code or config files as fast as I do. Not even close. (I'm sure there are some Emacs wizards out there, though).
 
 ## More COMBO power
 
