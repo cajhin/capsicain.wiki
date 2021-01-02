@@ -34,6 +34,7 @@ Work in progress (starting with Basics, and the latest features)
 * [[Function: comboNtimes()]]
 * [[Function: moddedKey()]]
 * [[Function: altChar()]]
+* [[Function: sequence]]
 * [[Function: deadkey()]]
 * [[Function: layerSwitch()]]
 * [[Function: layerPrevious()]]
