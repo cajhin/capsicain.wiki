@@ -139,8 +139,8 @@ When you define a combo with a real modifier like "Control + J = Left", you have
 
 1. you define `COMBO J [&.] > key (Left)
 1. you press Control. There is no rule for that, so Capsicain sends Control-Down to Windows
-1. you press J. Your Combo matches. Capsicain sends "Left down" to Windows
-1. Windows sees "Control down, Left down" and jumps one word to the left (if you're in a text editor).
+1. you press J. Your Combo matches. Capsicain sends "Left" to Windows
+1. Windows sees "Control down, Left" and jumps one word to the left (if you're in a text editor).
 
 Workarounds:
 - Use a combo with a virtual modifier instead
