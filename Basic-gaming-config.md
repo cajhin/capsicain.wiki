@@ -30,22 +30,31 @@ You can always press ESC+0 to disable, and ESC+1 to enable.
 You may want to have a different config for each game.  
 If gameA uses "Jump = T" and gameB uses "Jump = Control", then you could choose your own "Jump = Space", and map Space for each game.
 
-Extra config so LCtrl + F11/F12 lets you switch the layers.  
-You can always switch to a layer with ESC + 1..9 without specifying anything.  
+Extra config so LCtrl + F1/F2/F3 lets you switch the layers.  
+You can always switch to a layer with ESC + 1..9, without specifying anything.  
 
 ```
 [layer_1]
-OPTION layerName Witcher3
-REWIRE Space T
-COMBO F12  [..&.] > layerSwitch(2)
+OPTION layerName Regular_keyboard
+COMBO F2  [..&.] > layerSwitch(2)
+COMBO F3  [..&.] > layerSwitch(3)
 
 [layer_2]
+OPTION layerName Witcher3
+REWIRE Space T
+COMBO F1  [..&.] > layerSwitch(1)
+COMBO F3  [..&.] > layerSwitch(3)
+
+[layer_3]
 OPTION layerName RDR2
 REWIRE Space LCtrl
-COMBO F11  [..&.] > layerSwitch(1)
+COMBO F1  [..&.] > layerSwitch(1)
+COMBO F2  [..&.] > layerSwitch(2)
 ```
 
-Note: you could use the plain, unmodified F11/F12 keys to switch, with `COMBO F12  [] > layerSwitch(2)`, but then you no longer have a working F12 key.
+Note: you could use the plain, unmodified F1-F3 keys to switch, with `COMBO F1  [] > layerSwitch(1)`, but then you no longer have a working F1 key.
+
+Note: this example uses a "normal keyboard" layer_1 instead of an ON/OFF key. This allows you to define nice shortcuts outside of games.
 
 ## Debug mode
 
