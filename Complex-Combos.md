@@ -46,17 +46,32 @@ COMBO  RSHF   [.... .... ...&] > key(CAPSON)   #[LSHIFT] + [RSHIFT] = ShiftLock 
 
 ### Restore my other keys
 
-**TAB**: holding TAB makes it MOD10, tapping TAB creates a "Tab". (This works really well in real life).
+**TAB**
+
+holding TAB makes it MOD10, tapping TAB creates a "Tab". (This works really well in real life. This puts a Number Pad under my right hand, and does various special keys and shortcuts with the left hand).
 
 `REWIRE     TAB     MOD10       TAB`
 
 See [[Keyword: Rewire]] for details how to set up tapping.
 
-**LWIN**: holding LWIN makes it MOD11, tapping once then holding LWIN makes it LWIN. (rather new in my config, but works well so far).
+**LWIN**
+
+holding LWIN makes it MOD11, tapping once then holding LWIN makes it LWIN. (rather new in my config, but works well so far. I use Win combos to start applications).
 
 `REWIRE     LWIN    MOD11       //         LWIN`
 
-**ALT** holding any ALT makes it MOD12, tapping then holding makes it LALT/RALT. (this works well for me because I don't use the real Alt much. The Alt keys are in a *great* location if you have an Apple keyboard or similar, where LAlt is under the C/X keys. I love the Filco Minila Air for its extra Fn keys, bought two of them and retired the Apple boards).
+**ALT**
+
+Holding any ALT makes it MOD12, tapping then holding makes it LALT/RALT. 
+
+```
+REWIRE     LALT    MOD12  //  LALT
+REWIRE     RALT    MOD12  //  RALT
+```
+
+This works well for me because I don't use the real Alt much. The Alt keys are in a *great* location if you have an Apple keyboard or similar, where LAlt is under the C/X keys. (I love the Filco Minila Air for its extra Fn keys, bought two of them and retired the Apple boards).
+
+I use Alt combos to create all special keys !@#$ (){}[]<> `~|_.
 
 ## Step 4: Define MOD9 combos
 
