@@ -33,7 +33,7 @@ RALT    MOD12
 - Don't rewire Shift and Control. Those are used for a *lot* of standard Windows combos, and you don't want to deal with all of them.
 - The CapsLock key is in an excellent position on the home row, this is a great modifier for touch typists.
 
-## Restore your lost keys
+## Step 3: Restore your lost keys
 
 After `REWIRE Caps MOD9` you no longer have a CapsLock key. I don't use it often, but I need it.  
 -> define combos that restore the lost functionality
@@ -58,7 +58,7 @@ See [[Keyword: Rewire]] for details how to set up tapping.
 
 **ALT** holding any ALT makes it MOD12, tapping then holding makes it LALT/RALT. (this works well for me because I don't use the real Alt much. The Alt keys are in a *great* location if you have an Apple keyboard or similar, where LAlt is under the C/X keys. I love the Filco Minila Air for its extra Fn keys, bought two of them and retired the Apple boards).
 
-## Define MOD9 combos
+## Step 4: Define MOD9 combos
 
 This will give you the cursor keys without moving the right hand. Pressing CapsLock is **so** much faster than moving your right hand to the cursor keys and back to the homerow. We're not even talking about laptops. If I could have only one config, I would choose the cursor keys.
 
@@ -73,7 +73,7 @@ COMBO  K   [^^^& .... ....] > key(DOWN)
 - With ^^^& I explicitly define that this matches only when the CapsLock key is the only modifier. This lets me define additional combos like MOD9+MOD10+J
 - The 8 real modifiers are undefined, so the combo matches regardless of the state of Shift/Control/Win. Therefore, Shift+MOD9+J will result in Shift+Left. This is important, because Shift-Cursor selects and Control-Cursor jumps one word. Win-Cursor is nice, too. (learned just now: Alt+left/right is FireFox page back / forward)
 
-## Learn the new combo
+## Step 5: Learn the new combos
 
 Now that Caps+IJKL is cursor up/left/down/right, you must learn to use it.
 
