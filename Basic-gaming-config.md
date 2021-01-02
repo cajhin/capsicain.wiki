@@ -17,8 +17,7 @@ REWIRE L D
 REWIRE RALT CAPS
 ```
 
-The special thing about gaming is that you don't need a complete keyboard.
-
+The special thing about gaming is that you don't need a complete keyboard.  
 With this config, you have two 'W' keys and no 'I', but it doesn't matter while you're in the game.
 
 You have to switch back to 'normal keyboard' to type text.  
