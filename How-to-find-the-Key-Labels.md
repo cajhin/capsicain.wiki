@@ -62,7 +62,7 @@ Or:
 **! Be Careful** if you select something in the console, this will freeze the console, and all keyboard input.  
 Make sure you right-click into the console after copying.
 
-Some unusual keys have a label like `0x1F` (0x + the raw scancode).
+Some unusual keys have a label like `0x5A` (0x + the raw scancode). Just use that in your .ini.
 
 ## Nothing happens for some keys?
 
