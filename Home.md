@@ -7,11 +7,13 @@ Work in progress (starting with Basics, and the latest features)
 
 **Level 1: Easy things**
 
-[[Basics]]
+* [[Basics]]
 
-[[Apple keyboards]]
+* [[Apple keyboards]]
 
-[[How to find the Key Labels]]
+* [[How to find the Key Labels]]
+
+* Basic gaming config 
 
 **Level 2: Advanced**
 
