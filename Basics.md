@@ -12,7 +12,7 @@ Check that capsicain starts up. It doesn't do anything since the config is empty
 
 ## How to remap the A key to F (remap any real key)
 
-Below [layer_1], add
+Add a REWIRE rule.
 
 ```
 [layer_1]
