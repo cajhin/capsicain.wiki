@@ -54,6 +54,8 @@ COMBO F2  [..&.] > layerSwitch(2)
 
 Note: you could use the plain, unmodified F1-F3 keys to switch, with `COMBO F1  [] > layerSwitch(1)`, but then you no longer have a working F1 key.
 
+Also: beware of accidental layer changes (like: hit Escape, accidentally hit F1, too, suddenly all your Spaces turn into Controls). This will really mess with your head until you understand what just happened.
+
 Note: this example uses a "normal keyboard" layer_1 instead of an ON/OFF key. This allows you to define nice shortcuts outside of games.
 
 ## Debug mode
