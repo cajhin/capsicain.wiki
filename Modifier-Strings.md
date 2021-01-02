@@ -47,7 +47,7 @@ Each position in the mod string represents one modifier.
 You can test modifiers for any of the following states:
 
         &   AND: the modifier is down  
-        |   OR:  any of the OR modifiers is down  
+        |   OR:  any one or several of the OR modifiers is down  
         ^   NOT: the modifier is up  
         T   Tapped: The modifier was tapped. You can combine as many tapped and pressed modifiers as you want.  
         .   ignore this modifier, dont care about its state
@@ -56,7 +56,7 @@ You can test modifiers for any of the following states:
 
 **EXAMPLES**
 ```
-modifier string [.... .... .... ...&.] means "Left Control is down, don't care about other modifiers"  
+modifier string [.... .... .... ..&.] means "Left Control is down, don't care about other modifiers"  
 
 modifier string [&.] means the same. An & in position 2 from the right.  
 Spaces and leading '.' are just for pretty formatting.
