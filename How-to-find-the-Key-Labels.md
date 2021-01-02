@@ -47,7 +47,7 @@ These keys are special. They send no "key down", only a "key up" (or the other w
 
 If you need a special feature for these keys, open a ticket.
 
-**I cannot find the label for my special key**
+## I cannot find the label for my special key
 
 Either:  
 press [ESC]+[C] (for scan**C**odes) for a list of all keys
@@ -63,7 +63,7 @@ Or:
 Make sure you right-click into the console after copying.
 
 
-**Nothing happens for some keys?**
+## Nothing happens for some keys?
 
 Not all keys send out a key code. In that case, you cannot do anything with it.
 
