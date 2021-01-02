@@ -62,6 +62,7 @@ Or:
 **! Be Careful** if you select something in the console, this will freeze the console, and all keyboard input.  
 Make sure you right-click into the console after copying.
 
+Some unusual keys have a label like `0x1F` (0x + the raw scancode).
 
 ## Nothing happens for some keys?
 
