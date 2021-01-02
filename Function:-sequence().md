@@ -10,19 +10,19 @@ Writing key sequences manually is tedious. It's usually best to record [[Macros]
 
 Keys are defined with their usual label.
 
-Keys must be separated with _ underscore h_e_l_l_o
+Keys must be separated with _ underscore `h_e_l_l_o`
 
-key => Key down, key up event 
-&key => Key down event  
-^key => Key up event
+` key` => Key down, key up event  
+`&key` => Key down event   
+`^key` => Key up event
 
 All key downs must be completed with key ups.
 
-Creating uppercase requires explicit Shift action, like &LShf_a_^LShf
+Creating uppercase requires explicit Shift action, like `&LShf_a_^LShf`
 
-Virtual key SLEEP {ms} results in a pause between key events, like f_u_c_SLEEP:500_BSP_BSP_SLEEP:300_i_n_e
+Virtual key `SLEEP:{milliseconds}` results in a pause between key events, like `f_u_c_SLEEP:500_BSP_BSP_SLEEP:300_i_n_e`
 
-For very long sequences, SLEEP:1 every 10 or so keys may be needed, because capsicain by default may send too fast for the receiving app.
+For very long sequences, `SLEEP:1` every 10 or so keys may be needed, because capsicain by default may send too fast for the receiving app.
 
 ## Example
 
