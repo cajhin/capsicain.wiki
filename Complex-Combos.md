@@ -85,7 +85,7 @@ COMBO  K   [^^^& .... ....] > key(DOWN)
 ```
 
 **Notes**
-- With ^^^& I explicitly define that this matches only when the CapsLock key is the only modifier. This lets me define additional combos like MOD9+MOD10+J
+- With ^^^& I explicitly define that this matches only when the CapsLock key is the only virtual modifier. This lets me define additional combos like MOD9+MOD10+J
 - The 8 real modifiers are undefined, so the combo matches regardless of the state of Shift/Control/Win. Therefore, Shift+MOD9+J will result in Shift+Left. This is important, because Shift-Cursor selects and Control-Cursor jumps one word. Win-Cursor is nice, too. (learned just now: Alt+left/right is FireFox page back / forward)
 
 ## Step 5: Learn the new combos
