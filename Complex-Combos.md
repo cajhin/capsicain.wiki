@@ -94,25 +94,25 @@ Now that Caps+IJKL is cursor up/left/down/right, you must learn to use it.
 
 Do not underestimate this step. It takes a hundred times until your fingers learn to do it automatically, and only then will a config really improve your skills.
 
-It is easy to come up with ideas for funky 100 combos, but they will be useless until you have learned them. My approach was to start with a rather small set of combos (maybe 10), and expand as I learn them.
+It is easy to come up with ideas for 100 funky combos, but they will be useless until you have learned them. My approach was to start with a rather small set of combos (maybe 10), and expand as I learn them.
 
 Warning: learning new combos, then changing them and re-learn the new combos, is a pain in the finger. Think twice before you define your own setup. 
 
 I can recommend my own 'CapsLock' layer for cursor control, this one has been battle tested daily for many years.  
 It defines all other cursor keys like home/end/pageUp/backspace/delete.  
-It also defines A/S/D/F = Undo/Cut/Copy/Paste (very nice to have).
+It also defines A/S/D/F/G = Undo/Cut/Copy/Paste/Redo (very nice to have).
 
 The result is that I can do complex text edits with lots of moving around, marking, cutting, pasting - and all I do is keep CapsLock pressed, while my hands never move and the fingers go TaTaTaTaTa doing 5 edit operations per second.
 
 Truth be told, I've never seen anyone write or edit C/Java code or config files as fast as I do. Not even close. (I'm sure there are some Emacs wizards out there, though).
 
-## More COMBO power
+## More COMBO Power
 
-The `COMBO` keyword is a powerful one. It is the only one that can trigger functions(). See the Reference section for what functions exist and what they do.
+The [[Keyword: Combo]] is a powerful one. It is the only one that can trigger functions(). See the Reference section for which functions exist and what they do.
 
-## COMBO order
+## COMBO Order
 
-COMBOs are evaluated in the order they appear in the ini. The first rule wins.
+COMBOs are evaluated in the order they appear in the ini. The first matching rule wins.
 
 This is a bad config, because both Control+[1] and Shift+Control+[1] will produce F1:  
 ```
