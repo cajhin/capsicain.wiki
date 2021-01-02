@@ -1,6 +1,4 @@
-Instead of a manual
-
-Work in progress (starting with Basics, and the latest features)
+# The Capsicain manual
 
 
 [[Installation]]
