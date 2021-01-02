@@ -22,3 +22,10 @@ Creating uppercase requires explicit Shift action, like &LShf_a_^LShf
 
 Virtual key SLEEP {ms} results in a pause between key events, like f_u_c_SLEEP:500_BSP_BSP_SLEEP:300_i_n_e
 
+For very long sequences, SLEEP:1 every 10 or so keys may be needed, because capsicain by default may send too fast for the receiving app.
+
+## Example
+
+MOD9+H results in key action that types `Hello!` (on a US keyboard)
+
+`COMBO H [& .... ....] > sequence (&LSHF_H_^LSHF_E_L_L_O_&LSHF_1_^LSHF)  #Hello!
