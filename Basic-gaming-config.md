@@ -46,7 +46,7 @@ REWIRE Space LCtrl
 COMBO F11  [..&.] > layerSwitch(1)
 ```
 
-Note: you could use the plain, unmodified F11/F12 keys to switch, with `COMBO F12  [] > layerSwitch(2)`, but then you no longer have an F11 key.
+Note: you could use the plain, unmodified F11/F12 keys to switch, with `COMBO F12  [] > layerSwitch(2)`, but then you no longer have a working F12 key.
 
 ## Debug mode
 
