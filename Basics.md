@@ -23,7 +23,7 @@ Save, and Reload the config with [ESC]+[R] (or close and start capsicain)
 
 Now, if you press the [A] key, then Windows receives an [F].
 
-This is a hard, unconditional rule. This happens always and in every app / game / virtual machine. You may as well open your keyboard and solder a wire from A to F.
+This is a hard, unconditional rule. This happens always and in every app / game / virtual machine / login screen / security popup. You may as well open your keyboard and solder a wire from A to F.
 
 This happens regardless of any other key that may be pressed.
 
