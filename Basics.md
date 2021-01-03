@@ -79,8 +79,6 @@ GLOBAL StartInTraybar
 
 `GLOBAL StartMinimized`
 
-Note: the GLOBAL settings are always valid for all layers.
-
 ## I want two different configurations, for two apps / games
 
 Let's say you want to change CapsLock to "B" for Photoshop, and to "left control" for games.
@@ -99,3 +97,6 @@ Now you can switch between configurations with:
 - [ESC]+[2] - in games
 
 **You can configure up to nine independent layers** ( [layer_1] ... [layer_9] )
+
+Note: the GLOBAL settings are always valid for all layers. OPTIONs belong to one layer.
+
