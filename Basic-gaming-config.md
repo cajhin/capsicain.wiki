@@ -9,7 +9,7 @@ Pressing I results in W, and so on. RightAlt is now a second CapsLock key.
 ```
 GLOBAL capsicainOnOffKey SCRLOCK 
 
-[layer_1]
+[config_1]
 REWIRE I W
 REWIRE J A
 REWIRE K S
@@ -30,33 +30,33 @@ You can always press ESC+0 to disable, and ESC+1 to enable.
 You may want to have a different config for each game.  
 If gameA uses "Jump = T" and gameB uses "Jump = Control", then you could choose your own "Jump = Space", and map Space for each game.
 
-Extra config so LCtrl + F1/F2/F3 lets you switch the layers.  
-You can always switch to a layer with ESC + 1..9, without specifying anything.  
+Extra config so LCtrl + F1/F2/F3 lets you switch the configs.  
+You can always switch to a config with ESC + 1..9, without specifying anything.  
 
 ```
-[layer_1]
-OPTION layerName Regular_keyboard
-COMBO F2  [&.] > layerSwitch(2)
-COMBO F3  [&.] > layerSwitch(3)
+[config_1]
+OPTION configName Regular_keyboard
+COMBO F2  [&.] > configSwitch(2)
+COMBO F3  [&.] > configSwitch(3)
 
-[layer_2]
-OPTION layerName Witcher3
+[config_2]
+OPTION configName Witcher3
 REWIRE Space T
-COMBO F1  [&.] > layerSwitch(1)
-COMBO F3  [&.] > layerSwitch(3)
+COMBO F1  [&.] > configSwitch(1)
+COMBO F3  [&.] > configSwitch(3)
 
-[layer_3]
-OPTION layerName RDR2
+[config_3]
+OPTION configName RDR2
 REWIRE Space LCtrl
-COMBO F1  [&.] > layerSwitch(1)
-COMBO F2  [&.] > layerSwitch(2)
+COMBO F1  [&.] > configSwitch(1)
+COMBO F2  [&.] > configSwitch(2)
 ```
 
-Note: you could use the plain, unmodified F1-F3 keys to switch, with `COMBO F1  [] > layerSwitch(1)`, but then you no longer have a working F1 key.
+Note: you could use the plain, unmodified F1-F3 keys to switch, with `COMBO F1  [] > configSwitch(1)`, but then you no longer have a working F1 key.
 
-Also: beware of accidental layer changes (like: hit Escape, accidentally hit F1, too, suddenly all your Spaces turn into Controls). This will really mess with your head until you understand what just happened.
+Also: beware of accidental config changes (like: hit Escape, accidentally hit F1, too, suddenly all your Spaces turn into Controls). This will really mess with your head until you understand what just happened.
 
-Note: this example uses a "normal keyboard" layer_1 instead of an ON/OFF key. This allows you to define nice shortcuts outside of games.
+Note: this example uses a "normal keyboard" config_1 instead of an ON/OFF key. This allows you to define nice shortcuts outside of games.
 
 `[&.]` is a [[Modifier Strings]], an advanced topic.
 
