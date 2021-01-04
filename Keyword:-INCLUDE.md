@@ -7,13 +7,13 @@ These two .ini files result in the exact same configuration:
 **Without INCLUDE**
 
 ```
-[layer_1]
+[config_1]
 OPTION X
 REWIRE 1 A
 REWIRE 2 A
 COMBO xxx
 
-[layer_2]
+[config_2]
 OPTION Y
 REWIRE 1 A
 REWIRE 2 A
@@ -23,12 +23,12 @@ REWIRE 2 A
 **With INCLUDE**
 
 ```
-[layer_1]
+[config_1]
 OPTION X
 INCLUDE my_rewire
 COMBO xxx
 
-[layer_2]
+[config_2]
 OPTION Y
 INCLUDE my_rewire
 
@@ -37,4 +37,4 @@ REWIRE 1 A
 REWIRE 2 A
 ```
 
-INCLUDE is useful, if you have some common configs that you want to use in all layers.
+INCLUDE is useful, if you have some common configs that you want to use in all configs.
