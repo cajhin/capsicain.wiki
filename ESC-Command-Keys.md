@@ -14,8 +14,6 @@ Press [ESC]+[H] for an up-to-date list of commands.
 
 ## List of current ESC commands
 
-(Maybe outdated) 
-
 [H] Help
 
 [X] Exit
