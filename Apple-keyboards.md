@@ -13,6 +13,6 @@ If you have a PC laptop with an attached Apple keyboard, the keys on the laptop 
 Put this in your capsicain.ini:
 
 ```
-[layer_1]
+[config_1]
 OPTION FlipAltWinOnAppleKeyboards 
 ```
