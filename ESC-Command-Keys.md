@@ -2,8 +2,8 @@
 
 ESC Commands are hardcoded shortcuts that trigger Capsicain.
 
-ESC Commands work in layer 0 ("Capsicain disabled"),  
-but not when Capsicain is OFF.
+ESC Commands work in config 0 ("Capsicain disabled"),  
+but *not* when Capsicain is OFF (via GLOBAL capsicainOnOffKey {key}).
 
 To trigger a shortcut:
 1. press the real ESC key
@@ -20,7 +20,7 @@ Press [ESC]+[H] for an up-to-date list of commands.
 
 [X] Exit
 
-[0]..[9] switch layers. [0] is the 'do nothing but listen for commands' layer
+[0]..[9] switch configs. [0] is the 'do nothing but listen for commands' config
 
 [W] flip ALT <-> WIN on Apple keyboards
 
@@ -42,7 +42,7 @@ Press [ESC]+[H] for an up-to-date list of commands.
 
 [P] Password Enter/Playback. DO NOT USE if others can access your local machine.
 
-[I] Show processed Ini for the active layer
+[I] Show processed Ini for the active config
 
 [A] Autohotkey start
 
