@@ -1,17 +1,17 @@
-_All_ lines starting with `GLOBAL` are used for _all_ layers.
+_All_ lines starting with `GLOBAL` are used for _all_ configs.
 
 It does not matter where the GLOBALs are.  
 For readability, I recommend you put the GLOBALs on top of your config file, outside of any section.
 
-## GLOBAL activeLayerOnStartup {0..9}
-Switch to this layer on startup.
+## GLOBAL activeConfigOnStartup {0..9}
+Switch to this config on startup.
 
-Default: layer 1 is active on startup.
+Default: config 1 is active on startup.
 
 **Example**
 
-Always start with the [layer_3] config:  
-`GLOBAL activeLayerOnStartup 3`
+Always start with the [config_3] config:  
+`GLOBAL activeConfigOnStartup 3`
 
 ## GLOBAL capsicainOnOffKey {KeyLabel}
 
@@ -27,7 +27,7 @@ The key event is forwarded to Windows.
 
 ## GLOBAL debugOnStartup
 
-Show debug output from startup until the first layer is loaded. After that, the layer decides if debug is active (OPTION debug).
+Show debug output from startup until the first config is loaded. After that, the config decides if debug is active (OPTION debug).
 
 ## GLOBAL iniVersion {any string}
 {any string} is displayed on startup, and with Status (ESC+S).
