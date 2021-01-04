@@ -16,7 +16,7 @@
 **Level 2: Advanced**
 
 * [[Complex Combos]]
-* [[Multiple Layers]]
+* [[Multiple Configs]]
 * [[Alternative Keyboard Layouts]]
 * [[Macros]]
 * [[User and Password macros]]
@@ -45,7 +45,7 @@ Level 3: Developer
 * [[Function: altChar()]]
 * [[Function: sequence()]]
 * [[Function: deadkey()]]
-* [[Function: layerSwitch()]]
-* [[Function: layerPrevious()]]
+* [[Function: configSwitch()]]
+* [[Function: configPrevious()]]
 * [[Capsicain Virtual Keys]]
 * [[ESC Command Keys]]
