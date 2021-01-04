@@ -20,5 +20,5 @@ Depending on your what you need, you could also rewire C to J, then define a com
 
 I'd start with using Alpha maps. You can copy&paste the most popular ones (0.00001% of the population use it :) from the default capsicain.ini, near the bottom.
 
-If you are still learning, it's probably best to have a standard keyboard on layer_1 and your new layout on layer_2. Or, if you have no shortcuts defined (you should, they're awesome), put the alt layout on layer_1 and toggle it on/off with [GLOBAL capsicainOnOffKey {KeyLabel}](https://github.com/cajhin/capsicain/wiki/Keyword%3A-GLOBAL)
+If you are still learning, it's probably best to have a standard keyboard on config_1 and your new layout on config_2. Or, if you have no shortcuts defined (you should, they're awesome), put the alt layout on config_1 and toggle it on/off with [GLOBAL capsicainOnOffKey {KeyLabel}](https://github.com/cajhin/capsicain/wiki/Keyword%3A-GLOBAL)
 
