@@ -16,7 +16,7 @@ Key position in the FROM string equals the position of the resulting key in the 
 
 Both sets must define the same number of characters. 
 
-Only one alpha map per layer.
+Only one alpha map per config.
 
 Multiple blanks and line breaks do not matter. They are only for pretty formatting.
 
