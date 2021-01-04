@@ -4,9 +4,9 @@ Create a new file that replaces the default capsicain.ini
 
 Put a single line in there:
 
-`[LAYER_1]`
+`[CONFIG_1]`
 
-(you can also write [layer_1], case never matters).
+(you can also write [config_1], case never matters).
 
 Check that capsicain starts up. It doesn't do anything since the config is empty.
 
@@ -15,7 +15,7 @@ Check that capsicain starts up. It doesn't do anything since the config is empty
 Add a REWIRE rule.
 
 ```
-[LAYER_1]
+[CONFIG_1]
 REWIRE A F
 ```
 
@@ -32,7 +32,7 @@ This happens regardless of any other key that may be pressed.
 
 Ways to get your normal keyboard back:
 - press [ESC]+Backspace if something is stuck (this will do a soft reset of the keyboard state)
-- press [ESC]+[0] for layer 0 (capsicain disabled). Press [ESC]+[1] to activate your layer_1 config again.
+- press [ESC]+[0] for hardcoded "Config 0" (capsicain disabled). Press [ESC]+[1] to activate your config_1 config again.
 - close the capsicain window. Now you have 100% your normal keyboard.
 - press [ESC]+[X] to e**X**it (useful if you are in a game and don't see the desktop)
 
@@ -52,12 +52,12 @@ Press [ESC]+[H] (for **H**elp for a list of all capsicain ESC commands
 
 ## I have two keyboards. I want to mess only with one of them.
 
-Put this under your [layer_1]
+Put this under your [config_1]
 
 `OPTION ProcessOnlyFirstKeyboard`
 
 If there is more than one keyboard (e.g. laptop with USB keyboard attached),  
-Capsicain will process only the board that sends the first key stroke (after startup or layer change).  
+Capsicain will process only the board that sends the first key stroke (after startup or config change).  
 
 Useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
 
@@ -67,11 +67,11 @@ Press [ESC]+[T] (for **T**ray)
 
 This toggles traybar <> taskbar icon
 
-To make this permanent, put this line ABOVE your [layer_1] :
+To make this permanent, put this line ABOVE your [config_1] :
 ```
 GLOBAL StartInTraybar
 
-[layer_1]
+[config_1]
 (...your config...)
 ```
 
@@ -84,10 +84,10 @@ GLOBAL StartInTraybar
 Let's say you want to change CapsLock to "B" for Photoshop, and to "left control" for games.
 
 ```
-[layer_1]
+[config_1]
 REWIRE CAPS B
 
-[layer_2]
+[config_2]
 REWIRE CAPS LCTRL
 ```
 
@@ -96,7 +96,7 @@ Now you can switch between configurations with:
 - [ESC]+[1] - in Photoshop
 - [ESC]+[2] - in games
 
-**You can configure up to nine independent layers** ( [layer_1] ... [layer_9] )
+**You can configure up to nine independent configs** ( [config_1] ... [config_9] )
 
-Note: the GLOBAL settings are always valid for all layers. OPTIONs belong to one layer.
+Note: the GLOBAL settings are always valid for all configs. OPTIONs belong to one config.
 
