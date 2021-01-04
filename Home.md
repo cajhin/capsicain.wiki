@@ -25,6 +25,7 @@
 * Get the [[Latest version]]
 
 Level 3: Developer
+
 [[Build with VS2017]]
 
 **Reference**
