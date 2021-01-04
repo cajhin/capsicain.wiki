@@ -1,14 +1,14 @@
 # OPTION keyword
 
-OPTIONs are used inside layers. Each layer must define its own options.
+OPTIONs are used inside configs. Each config must define its own options.
 
-## OPTION layerName {any string}
-Defines the name of the layer. This is for convenience only, so you don't have to remember the layer numbers.
+## OPTION configName {any string}
+Defines the name of the config. This is for convenience only, so you don't have to remember the config numbers.
 
-This string is shown on layer change, and with the Status command.
+This string is shown on config change, and with the Status command.
 
 ## OPTION debug
-Turns on debug output for this layer.
+Turns on debug output for this config.
 
 **Notes**
 - updating the console with new text takes much longer than the actual key processing; but you will not notice it, it is in the 1-2 millisecond range.
@@ -17,7 +17,7 @@ Turns on debug output for this layer.
 - debugging is only shown in the console. Nothing is **ever** written to disk.
 
 ## OPTION flipYZ
-Flips the Y and Z key for this layer.  
+Flips the Y and Z key for this config.  
 Only useful for people with German keyboards (basically changes the alpha keys from QWERTY to QWERTZ).
 
 This option can be toggled with [ESC]+[Z] anytime.  
@@ -44,7 +44,7 @@ This option can be toggled with [ESC]+[W]
 
 ## OPTION processOnlyFirstKeyboard
 If there is more than one keyboard (e.g. laptop with USB keyboard attached), 
-then Capsicain will process only the board that sends the first key stroke after each layer change. 
+then Capsicain will process only the board that sends the first key stroke after each config change. 
 
 This is useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
 
