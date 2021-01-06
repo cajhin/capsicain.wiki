@@ -21,7 +21,7 @@ If you want to play with it, you should know:
 - \ is Enter, / is Shift. Create "/\" characters with ALT + F and J
 - ALT and WIN are used for special things. Tap-then-press the Alt key for real ALT; same with WIN.
 
-Other than that, your keyboard should work as usual. All 'extra' features are combos you don't have or know.
+Other than that, your keyboard should work as usual. All 'extra' features are combos you don't know (like Tab+1 = F1).
 
 # Reasons behind the kingcon
 
