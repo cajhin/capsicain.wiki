@@ -24,6 +24,9 @@
 * [[Define special/accented characters]]
 * Get the [[Latest version]]
 
+* [[About my own 'king' configuration]]
+
+
 Level 3: Developer
 
 * [[Build with VS2017]]
