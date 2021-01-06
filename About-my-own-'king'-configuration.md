@@ -32,6 +32,7 @@ If you want to create your own advanced setup, you might be interested in my exp
 - can't touch type code on international layout
 - can't type international characters on US layout
 - cursor and all edit keys require slow hand moves
+- Control kinda sucks. But you can't just get used to a HHKB, because that will mess you up on laptops
 - many laptops and small keyboards don't follow the IBM layout standard
 - switching keyboards (ANSI/ISO, Apple/IBM, non-standard boards) is difficult
 - lots of finger stretching (especially with the pinkies)
@@ -51,7 +52,7 @@ US-English is *the* original layout. All other keyboard layouts are 'translation
 
 Your capsicain.ini must match the Windows layout. You *could* write an .ini that works with a Windows German layout, but then you would have to send the keycombo "AltGr+8" to create `[`, when every keyboard has a dedicated [ key (which Windows translates to Ü for German layouts) . 
 
-Lots of potential confusion; and if you run Photoshop, brush size changes with the `[` key, and not an imaginary "Ä" key.
+Lots of potential confusion; and if you run Photoshop, brush size changes with the `[` key, and not an imaginary "Ü" key.
 
 You lose some international characters when you go US, but you can revive them all with a capsicain config.
 
