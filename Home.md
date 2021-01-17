@@ -16,7 +16,6 @@
 **Level 2: Advanced**
 
 * [[Complex Combos]]
-* [[Modifier Strings]]
 * [[Multiple Configs]]
 * [[Alternative Keyboard Layouts]]
 * [[Macros]]
