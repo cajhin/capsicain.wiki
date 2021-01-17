@@ -2,7 +2,7 @@
 
 Defining Combos is the heart of Capsicain, powerful, flexible, and a bit complex.
 
-Below, I will describe how my own 'King configuration' works. I've been using and refining this configuration for 15 years; I wrote Capsicain with it; I'm writing this paragraph with it. I can recommend it.
+Below, I will describe how my own 'King configuration' works. I've been using and refining this configuration for 15 years; I wrote Capsicain with it; I'm writing this paragraph with it. I would recommend it wholeheartedly for touchtypists and programmers.
 
 Let's do an awesome thing: map CapsLock + I J K L to the cursor keys.
 
