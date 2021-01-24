@@ -71,6 +71,6 @@ A quick first summary is:
 
 ## Debug mode
 
-Debug output is toggled with ESC+D. It takes about a millisecond to print a line for each key event, so if you're ultra serious about your input lag, turn debugging off before you enter the World championship finals.
+Debug output is toggled with ESC+D. Processing a key takes about two milliseconds with debug on, and 0.02 milliseconds with debug off; so if you're ultra serious about your input lag, turn debugging off before you enter the World championship finals.
 
 
