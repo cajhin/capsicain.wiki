@@ -19,11 +19,17 @@ If a plain key is defined, it will toggle the ON/OFF state.
 
 While OFF, capsicain does nothing except listen for the onOff key; even ESC combos will not work.
 
-The key event is forwarded to Windows.
+The actual key event is *not* forwarded to Windows, so you lose the original key (similar to REWIRE).
 
-**Note** `SCRLOCK` is a nice key for turning off capsicain, because
-- it is rather useless (toggling the ScrollLock state on doesn't do anything in Win10 ?)
-- the "Capsicain OFF" state is indicated by the ScrollLock LED
+**LEDs**
+
+The three keys with LEDs
+- CAPS
+- SCRLOCK
+- NUMLOCK
+
+have a special feature: if one of these keys is used as the capsicainOnOffKey, their corresponding LED is controlled by the capsicain On/Off state. You can still toggle the actual function (e.g. Capslock) with COMBO x [] > key(caps),   
+but the LED does not react to the capslock state, it shows the capsicain OnOff state at all times.
 
 ## GLOBAL debugOnStartup
 
