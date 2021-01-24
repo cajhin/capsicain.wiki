@@ -42,9 +42,14 @@ Put this in your .ini: `GLOBAL capsicainOnOffKey SCRLOCK `
 
 Now you can tap the ScrollLock key to turn capsicain on and off.  
 The ScrollLock LED lights up when capsicain is off.  
+The actual keypress is not forwarded to Windows.  
+
 [ESC] commands will _not_ work when capsicain is turned off.
 
 You can use any other key like F12 instead of SCRLOCK (but careful, using the Enter key will obviously cause trouble).
+
+See [[Keyword: GLOBAL]] for more details.
+
 
 ## I forgot the [ESC] command keys
 
