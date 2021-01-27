@@ -62,7 +62,7 @@ The capsicain console is minimized on startup.
 
 Useful when you have a stable config and you don't want to see the console anymore.
 
-## GLOBAL DontTranslateMessyKeys
+## GLOBAL DontTranslateMessyKeys (developer feature)
 Do not map certain "multi-scancode" keys to a virtual key internally.  
 Example: key combo Ctrl+Pause actually produces scancodes for Ctrl+Break. By default, capsicain maps this back to Ctrl+Pause, so you don't need to know that the Pause key is schizophrenic.
 
@@ -70,7 +70,7 @@ Internal mapping should make life easier in most cases, but if you want low-leve
 
 Details: [[Messy Keys (Caps Scroll Num)Lock, Print, Pause, Esc]]
 
-## GLOBAL DontProtectConsole
+## GLOBAL DontProtectConsole (developer feature)
 Allow key combos to stop / freeze capsicain.
 
 For historical reasons, some key combos produce "program freeze/break" signals. 
