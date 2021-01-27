@@ -42,7 +42,7 @@ Ways to get your normal keyboard back:
 Put this in your .ini: `GLOBAL capsicainOnOffKey SCRLOCK `
 
 Now you can tap the ScrollLock key to turn capsicain on and off.  
-The ScrollLock LED lights up when capsicain is off.  
+The ScrollLock LED lights up when capsicain is on, regardless of the actual 'ScrollLock state' in Windows.  
 The actual keypress is not forwarded to Windows.  
 
 [ESC] commands will _not_ work when capsicain is turned off.
