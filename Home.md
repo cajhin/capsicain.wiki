@@ -52,5 +52,5 @@ Level 3: Developer
 * [[Function: configPrevious()]]
 * [[Function: record/playMacro()]]
 * [[Capsicain Virtual Keys]]
-* [[Messy Keys (Caps/Scroll/Num)Lock, Pause, Esc]]
+* [[Messy Keys (Caps Scroll Num)Lock, Print, Pause, Esc]]
 * [[ESC Command Keys]]
