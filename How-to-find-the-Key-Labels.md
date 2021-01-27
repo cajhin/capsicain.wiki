@@ -1,26 +1,17 @@
 ## How to find the key labels for my keys
 
-The key labels that you use in the capsicain.ini are different from Autohotkey or TMK.
+The key labels that you use in the capsicain.ini are a bit different from Autohotkey or TMK.
 
-**Simple keys**
-
-```
-A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
-1 2 3 4 5 6 7 8 9 0 
-, . 
-F1 F2 F3 .... F23
+Assuming a standard keyboard (IBM Model M)
 ```
 
-**Modifier and Control key labels**
+ESC  F1  F2  F3  F4  F5  F6  F7  F8  F9  F10 F11 F12 F13     PRINT SCRLOCK PAUSE  
+ `   1   2   3   4   5   6   7   8   9   0   -   =   BSP     INS    HOME    PGUP    NUMLOCK NP/ NP* NP-
+TAB   Q   W   E   R   T   Y   U   I   O   P   [   ]   \      DEL    END   PGDOWN        NP7 NP8 NP9 NP+
+CAPS   A   S   D   F   G   H   J   K   L   ;   '   \ RET                                NP4 NP5 NP6 
+LSHF L\ Z   X   C   V   B   N   M   ,   .   /       RSHF             UP                 NP1 NP2 NP3 NPRET
+LCTRL  LWIN  LALT       SPACE      RALT  APP RWIN  RCTRL     LEFT   DOWN   RIGHT        NP0     NP.
 
-```
-LSHF LCTRL LWIN LALT 
-RSHF RCTRL RWIN RALT 
-SPACE RET BSP TAB CAPS 
-UP DOWN LEFT RIGHT
-INS DEL HOME END PGUP PGDOWN
-(Numpad keys:) NP0 ... NP9 NP* NP/ NP+ NP-
-NUMLOCK PRINT SCRLOCK PAUSE
 ```
 
 For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
@@ -31,11 +22,13 @@ For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift k
 `/ ; ' \ [ ] - = `
 
 If you use an international keyboard layout, this is a bit confusing.  
-For example, Windows translates the [;] key to "Ö" on a German keyboard - but it is still the [;] key!
+For example, Windows translates the [;] key to "Ö" for German language settings - but it is still the [;] key!
 
 **Only on ISO (Euro) boards**
 
 `L\` is the 'left backslash key', between Left Shift and Z.
+
+The right backslash is either above (ANSI) or left of (ISO) the Return key, but it's the same key (scancode).
 
 **Only on Korean boards**
 
