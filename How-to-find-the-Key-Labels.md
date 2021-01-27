@@ -20,7 +20,7 @@ SPACE RET BSP TAB CAPS
 UP DOWN LEFT RIGHT
 INS DEL HOME END PGUP PGDOWN
 (Numpad keys:) NP0 ... NP9 NP* NP/ NP+ NP-
-NUMLOCK SCRLOCK PAUSE
+NUMLOCK PRINT SCRLOCK PAUSE
 ```
 
 For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
