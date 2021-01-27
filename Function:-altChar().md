@@ -1,12 +1,12 @@
 # altChar ( number )
 
-`number` any integer number
+`number` any decimal number
+
+or
+
+`+hexnumber` for Unicode.
 
 This produces special characters by sending "AltGr + NumPadNumber" code to Windows.
-
-There are two Windows standards for this, with 3-digit codes and with 4-digit codes.
-
-See [[https://sites.psu.edu/symbolcodes/windows/codealt/]]
 
 This will send:
 1. RALT down
@@ -14,6 +14,17 @@ This will send:
 1. RALT up
 
 This will _not_ clear any pressed modfiers, so if Ctrl-A triggers the function, then Ctrl is down and will mess with the Alt combo.
+
+There are three Windows standards for this:
+- with 3-digit codes, no leading zero `123`
+- with 4-digit codes, leading zero `0123`
+- leading + like `+11D` for hexadecimal Unicode
+
+See [[https://sites.psu.edu/symbolcodes/windows/codealt/]] for traditional codes.
+
+See [[https://en.wikipedia.org/wiki/Unicode_input#Hexadecimal_input]] for hex Unicode.  
+  NOTE: this form of input requires the registry entry  
+  `HKEY_CURRENT_USER\Control Panel\Input Method\EnableHexNumpad 1`
 
 ## Example
 
