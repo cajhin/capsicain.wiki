@@ -50,5 +50,6 @@ Level 3: Developer
 * [[Function: deadkey()]]
 * [[Function: configSwitch()]]
 * [[Function: configPrevious()]]
+* [[Function: record/playMacro()]]
 * [[Capsicain Virtual Keys]]
 * [[ESC Command Keys]]
