@@ -62,10 +62,10 @@ Note: this example uses a "normal keyboard" config_1 instead of an ON/OFF key. T
 
 A quick first summary is:
 ```
-[]  stands for 'I don't care about modifiers
-[&] stands for 'and Left Shift is down'
-[&.] 'and Left Control is down'
-[&..] 'and Left Win is down'
+    [] means 'I don't care about modifiers
+   [&] means 'and Left Shift is down'
+  [&.] 'and Left Control is down'
+ [&..] 'and Left Win is down'
 [&...] 'and Left Alt is down'
 ```
 
