@@ -67,6 +67,9 @@ A quick first summary is:
   [&.] 'and Left Control is down'
  [&..] 'and Left Win is down'
 [&...] 'and Left Alt is down'
+
+[&..&] 'and Left Shift and Left Alt is down'
+
 ```
 
 ## Debug mode
