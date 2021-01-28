@@ -22,6 +22,7 @@
 * [[User and Password macros]]
 * [[Combine with AutoHotKey]]
 * [[Define special/accented characters]]
+* [[Linux VMs, RDP considerations]]
 * Get the [[Latest version]]
 
 * [[About my own 'king' configuration]]
