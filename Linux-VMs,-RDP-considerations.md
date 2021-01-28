@@ -35,4 +35,4 @@ With the setting on, you must slow down the send function with
 > [ESC]+[.] or  
 > OPTION DelayForKeySequenceMS {milliseconds}
 
-otherwise, key events will be dropped randomly. How much delay your RDP needs, depends on how fast your network is. Usually 5-10 ms in my environments.
+otherwise, key events will be dropped randomly. How much delay your RDP needs, depends on how fast your network is. Usually 1-10 ms in my environments.
