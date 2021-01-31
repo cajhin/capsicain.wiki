@@ -13,7 +13,7 @@ If the option is unchecked, then Windows processes the keystrokes first, and onl
 
 The latter has two implications:
 - Windows shortcuts (e.g. to Win+E to start Explorer) don't work when the VM has focus (might be desirable though)
-- The VM tracks its own CapsLock state, independent of Windows. This messes with key(CAPSON) and key(CAPSOFF), since capsicain always queries the state of CapsLock in Windows; it doesn't know anything about a Linux VM.
+- The VM tracks its own CapsLock state, independent of Windows. This messes with key(CAPSON) and key(CAPSOFF), since capsicain always queries the state of CapsLock in Windows; it doesn't know anything about a Linux VM. You cannot turn Linux Capslock OFF when it is already off in Windows.
 
 I always uncheck the `auto capture keyboard` feature.
 
