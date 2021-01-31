@@ -8,7 +8,7 @@ Some of those key combos have the nasty habit of pausing or stopping capsicain, 
 When Capsicain is in the foreground, it drops these pause/exit codes.
 
 If you don't need protection or want to mess with those keys in detail, define  
-`DontProtectConsole`
+`GLOBAL DontProtectConsole`
 
 ## Shifting scancodes
 When keys have double/triple functions, I map them to a single keycode to make life easier.  
