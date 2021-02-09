@@ -43,7 +43,7 @@ Sleep n milliseconds before sending the next key.
 
 Maximum 30.000 (30 seconds)
 
-Can only be used with function sequence()
+Can only be used with [[Function: sequence()]].
 
 Use it like
 
@@ -51,6 +51,14 @@ Use it like
 
 Note: sleeping was done up to version 69 with virtual key PAUSE, which interpreted the :value as 1/10th seconds.  
 This was a hack since the value was limited to 255 back then.
+
+### CONFIGSWITCH
+
+Switch to the given configuration (by number), when used with [[Function: sequence()]].
+
+Use it like
+
+`COMBO (something) > sequence(CONFIGSWITCH:2_SCRLOCK)`
 
 ## Internal Use only
 
@@ -61,5 +69,4 @@ They are used by Capsicain internally, to trigger certain events.
 - DEADKEY : the next key will be used to set the modifierState.activeDeadkey
 - TEMPRELEASEKEYS : break all keys that have been sent, and remember them
 - TEMPRESTOREKEYS : make all keys that have been down before TEMPRELEASEKEYS
-- CONFIGSWITCH: the next key will switch to config (next key)
 - CONFIGPREVIOUS: switch back to the previously used config
