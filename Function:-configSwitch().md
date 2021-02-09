@@ -27,3 +27,5 @@ and [[Keyword: INCLUDE]] that section in every config.
 
 If you mostly work on only two configs, [[Function: configPrevious()]] is your friend.
 
+For combining a configuration switch with certain keystrokes, you can use virtual key `CONFIGSWITCH:{config#}` in [[Function: sequence()]] instead of this function.
+
