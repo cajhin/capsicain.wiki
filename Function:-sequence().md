@@ -24,6 +24,10 @@ Virtual key `SLEEP:{milliseconds}` results in a pause between key events, like `
 
 For very long sequences, `SLEEP:1` every 10 or so keys may be needed, because capsicain by default may send too fast for the receiving app.
 
+Virtual key `CONFIGSWITCH:{config#}` switches to the configuration with the given number, like `CONFIGSWITCH:2_SCRLOCK`.
+
+Using this virtual key by itself in a sequence is equivalent to using [[Function: configSwitch()]]. Combining it with other key strokes, especially toggle keys like `NUMLOCK` or `SCRLOCK` (often with a LED on the keyboard), would be a reason to use theis virtual key in a sequence to change to another configuration.
+
 ## Example
 
 MOD9+H results in key action that types `Hello!` (on a US keyboard)
