@@ -32,4 +32,10 @@ F14 & 3 up::jCopy2Clipboard(3)
 - Capsicain can autostart AHK with `GLOBAL startAHK`
 - ESC+A starts **A**utohotkey. ESC+Y ends autohotke**Y**
 - F14 and F15 have a hardcoded feature: they are always sent out a bit slow, so that AHK has no problems to keep up.
-- there might be a more elegant way to trigger AHK, maybe direct Windows messaging, but I never looked into it. F14 works for me.
+
+# 'Installing' AutoHotkey
+Capsicain will not use an AHK installed on the system.
+
+To autostart AHK on capsicain startup, copy an autohotkey.exe and autohotkey.ahk to the same folder as capsicain.exe  
+
+
