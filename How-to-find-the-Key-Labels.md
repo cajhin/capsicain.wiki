@@ -2,17 +2,13 @@
 
 The key labels that you use in the capsicain.ini are a bit different from Autohotkey or TMK.
 
-Assuming a standard keyboard (IBM Model M)
-```
+On a keyboard with ANSI layout:
 
-ESC  F1  F2  F3  F4  F5  F6  F7  F8  F9  F10 F11 F12 F13     PRINT SCRLOCK PAUSE  
- `   1   2   3   4   5   6   7   8   9   0   -   =   BSP     INS    HOME    PGUP    NUMLOCK NP/ NP* NP-
-TAB   Q   W   E   R   T   Y   U   I   O   P   [   ]   \      DEL    END   PGDOWN        NP7 NP8 NP9 NP+
-CAPS   A   S   D   F   G   H   J   K   L   ;   '   \ RET                                NP4 NP5 NP6 
-LSHF L\ Z   X   C   V   B   N   M   ,   .   /       RSHF             UP                 NP1 NP2 NP3 NPRET
-LCTRL  LWIN  LALT       SPACE      RALT  APP RWIN  RCTRL     LEFT   DOWN   RIGHT        NP0     NP.
+![Capsicain key names ANSI](https://gist.github.com/bitoj/83c6749d4ef00a92094cbd08c96b816f/raw/1e0f1186cc7b8ca284016a432d1d1f4fa463516d/capsicain-names-ansi.png)
 
-```
+and with ISO layout:
+
+![Capsicain key names ISO](https://gist.github.com/bitoj/83c6749d4ef00a92094cbd08c96b816f/raw/1e0f1186cc7b8ca284016a432d1d1f4fa463516d/capsicain-names-iso.png)
 
 For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
 
