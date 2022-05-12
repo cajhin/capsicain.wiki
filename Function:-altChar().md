@@ -13,6 +13,9 @@ This will send:
 1. down+up for each digit, virtually typed on the Numpad
 1. RALT up
 
+This requires NumLock=on (Numpad is set to produce numbers).  
+altChar() will fail with NumLock off ('cursor mode').
+
 This will _not_ clear any pressed modfiers, so if Ctrl-A triggers the function, then Ctrl is down and will mess with the Alt combo.
 
 There are three Windows standards for this:
@@ -23,7 +26,7 @@ There are three Windows standards for this:
 See [[https://sites.psu.edu/symbolcodes/windows/codealt/]] for traditional codes.
 
 See [[https://en.wikipedia.org/wiki/Unicode_input#Hexadecimal_input]] for hex Unicode.  
-  NOTE: this form of input requires the registry entry  
+  NOTE: hex Unicode input requires the registry entry  
   `HKEY_CURRENT_USER\Control Panel\Input Method\EnableHexNumpad 1`
 
 ## Example
