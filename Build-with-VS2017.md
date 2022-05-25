@@ -1,3 +1,5 @@
+The standard IDE to edit and build is Visual Studio 2019.
+
 To build with Visual Studio 2017:
 1. right click the 'capsicain' project
 1. Change Properties > General > Platform Toolset to "Visual Studio 2017 (v141)"
