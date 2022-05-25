@@ -7,10 +7,12 @@ Instead, I type the password once after each reboot. It is stored only in memory
 tap Caps + LCtrl + U : start recording the username (stop with ESC).  
 tap Caps + U : replay the username
 
+```
 COMBO  U   [^^^T ^^^^ ^^&^] > recordSecretMacro(11) #U/P needs taps because Ctrl+Caps+U -> Ctrl+End
 COMBO  U   [^^^T ^^^^ ^^^^] > playMacro(11)
 COMBO  P   [^^^T ^^^^ ^^&^] > recordSecretMacro(12)
 COMBO  P   [^^^T ^^^^ ^^^^] > playMacro(12)
+```
 
 **This works everywhere, including the Windows login screen**
 
