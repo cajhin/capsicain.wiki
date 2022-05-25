@@ -28,12 +28,12 @@
 * [[About my own 'king' configuration]]
 
 
-Level 3: Developer
+**Level 3: Developer**
 
 * [[Build with VS2017]]
 
 
-Problems & Solutions 
+**Problems & Solutions**
 
 * [[X doesn't work]]
 
