@@ -50,8 +50,9 @@ COMBO F1 [&^] > playMacro(1)     #play back with LCtrl+F1
 ```
 **Stop recording a configured macro** with ESC.
 
-**Hidden macros for passwords**
+### Secret macros for passwords
 
 `recordSecretMacro(1)` the keys are never shown in the console log, and obfuscated in RAM.  
 This is not super securely encrypted, but probably good enough for the average password.
 
+Note: you cannot have macro(1) and secretMacro(1) at the same time.
