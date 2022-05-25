@@ -32,6 +32,11 @@ Level 3: Developer
 
 * [[Build with VS2017]]
 
+
+Problems & Solutions 
+
+* [[X doesn't work]]
+
 **Reference**
 
 * [[.ini Rules]]
