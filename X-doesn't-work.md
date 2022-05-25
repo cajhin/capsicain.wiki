@@ -2,7 +2,7 @@
 
 Some special keys (media keys, power keys and the like) are not real keys, and they don't send a "key pressed" event.
 
-capsicain does not handle these keys, at all. Check if Autohotkey maybe has a special handler.
+capsicain does not handle these 'buttons', at all. Check if Autohotkey maybe has a special handler.
 
 To check if a key is a "real" key: 
 - enable debug output [ESC]+[D]
@@ -22,7 +22,7 @@ I only encountered this with a specific bluetooth keyboard, not with Logitechs (
 
 See https://github.com/cajhin/capsicain/issues/70
 
-## Special çhärs with AltChar() worked, but now they don't, after I touch a VirtualBox VM
+## Special çhärš with AltChar() worked, but now they don't, after I touch a VirtualBox VM
 
 For AltChar combos in Windows, NumLock must be ON.  
 Even if you don't have a Number Pad, Windows still tracks the NumLock status.
