@@ -25,6 +25,8 @@ An incoming key matches a combo IF
 If the key matches the combo, the function() is triggered.  
 No other combos or alpha mappings will be evaluated.
 
+Combo triggers on key down, so all resulting key events are written immediately; the "key up" events when releasing the combo are ignored.
+
 # Examples
 
 MOD9 + J (with MOD10-12 up) results in cursor left :
