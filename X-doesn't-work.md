@@ -9,6 +9,18 @@ To check if a key is a "real" key:
 - press a normal key like [A] : you should see a new line
 - press the special key. If there is a new line, read the key name. If there is no new line, it won't work.
 
+## Some key combos are not recognized
+
+There is a hardware issue called "ghosting", which means that on some keyboards, some key combination blocks other keys.  
+For example, when I press W+A+S+D on my Apple keyboard, only W+A is recognized, but that combo blocks S+D.
+
+This is a hardware limitation. The only workaround is to use another keyboard (google 'key ghosting' and 'n-key rollover').
+
+Generally speaking, the 'real' modifier keys like shift don't block anything else. Two-key combos are always ok. 3 or more keys, with keys on the same physical row or column, might block each other, unless the manufacturer spent a couple extra $$ on the logic board to prevent this.
+
+To check if your keyboard can see certain combos, use this test page:
+https://www.microsoft.com/applied-sciences/projects/anti-ghosting-demo
+
 ## Sending `SLEEP` does nothing (probably other keys, too)
 It seems that Windows does not react to the old SLEEP key, my Logitech instead sends some USB event that is not a key.
 
