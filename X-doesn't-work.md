@@ -53,13 +53,13 @@ This happens when the Interception driver is not installed. Check the installati
 
 ## Windows 11 version 22H2 cannot minimize to tray
 
-## Short Version
+### Short Version
 
 Don't start capsicain.exe directly. Create a shortcut that starts  
 `conhost.exe c:\your\path\capsicain.exe`
 Also set "Start in:" to your capsicain folder.
 
-## Long version
+### Long version
 
 Windows 11 comes with a new, better console called `Terminal`. The 22H2 update makes this Terminal the default.
 
@@ -67,16 +67,7 @@ The Terminal window can now host many console apps in tabs, therefore apps must 
 
 **Result** capsicain can no longer minimize to tray, and remove the icon from the toolbar.
 
-### Workaround A
-Make the old console host the default:
-
-Start > Settings > search for 'Terminal Settings' > Terminal > select 'Windows Console Host'
-
-(You can also change the default in the Terminal app itself under Settings > Default terminal application)
-
-I do not recommend this, the new Terminal is nice, and I *want* to run most batch apps there.
-
-### Workaround B
+#### Workaround A
 Explicitly start capsicain in the old console host. To do so:
 1. in Explorer, create a shortcut for capsicain.exe (drag&drop the exe with the *right* mouse button to a free area)
 1. right-click the Shortcut > Properties
@@ -84,4 +75,13 @@ Explicitly start capsicain in the old console host. To do so:
 1. Change `Start in:` to `"c:\your\path\capsicain\"`
 1. If you like, `Change Icon` and point to the capsicain.exe
 1. To auto-start on Windows startup, open `shell:startup` and copy the shortcut there 
+I do not recommend this, the new Terminal is nice, and I *want* to run most batch apps there.
+
+#### Workaround B
+
+Make the old console host the default:
+
+Start > Settings > search for 'Terminal Settings' > Terminal > select 'Windows Console Host'
+
+(You can also change the default in the Terminal app itself under Settings > Default terminal application)
 
