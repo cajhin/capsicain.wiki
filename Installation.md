@@ -20,7 +20,7 @@ Out of the box this will use the default capsicain.ini. That's my own ini, and i
 
 To test that it works, press (for example) Alt+J K L for `\{}` or CapsLock+J K L for 'cursor left down right'.
 
-Continue with (chapter Easy)
+Continue with [Basics](./Basics)
 
 
 If you cannot minimize capsicain to the tray in Windows 11, or if you run into other problems, check  
