@@ -24,4 +24,4 @@ Continue with (chapter Easy)
 
 
 If you cannot minimize capsicain to the tray in Windows 11, or if you run into other problems, check  
-[**X** doesn't work](https://github.com/cajhin/capsicain/wiki/X-doesn't-work)
+[**X** doesn't work](./X-doesn't-work)
