@@ -45,3 +45,8 @@ If your keyboard has no NumLock LED, then VirtualBox sets the state to OFF every
 Fix: `VBoxManage setextradata "<vm-name>" GUI/HidLedsSync "0"`
 
 [Thx Martin for figuring it out](https://martinvanbeurden.nl/blog/virtualbox-numlock-weirdness/)
+
+
+## ERROR: Received unexpected SC_NOP Key Stroke code 0.
+
+This happens when the Interception driver is not installed. Check the installation guide.
