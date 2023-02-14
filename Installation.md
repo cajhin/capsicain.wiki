@@ -1,6 +1,6 @@
 # Installation
 
-Prerequisite: Windows 10, local admin rights
+Prerequisite: Windows 10 or 11, local admin rights
 
 Vista, Win7 and higher should work (? I can't test it),  
 XP does not work.
