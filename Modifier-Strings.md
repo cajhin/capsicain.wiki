@@ -108,14 +108,15 @@ If you rewire regular keys to modifiers, you might have problems to press many o
 
 In other words, the labels on your keyboard do not always tell the truth. The "semicolon" switch on a German keyboard has a "Ö" keycap on it. Windows (or Linux or MacOS) will later translate incoming "semicolon" to "Ö" if a German layout is active. Capsicain sees the semicolon, it knows nothing about language settings and other fancy stuff.
 
-Deep down the driver stack, the labels on the IBM Model M (US) keyboard are the only truth. It says that the bottom left key is Z, and that key will always send a Z (unless you have a programmable keyboard, or a hardware DVORAK board, but then you already know all this).
+Deep down the driver stack, the labels on the IBM Model M (US) keyboard are the only truth. It says that the bottom left key is "key 44", and that key will always send a "44" (unless you have special hardware like a DVORAK board, but then you already know all this).
+If your keyboard layout is "Standard English", then your OS translates "key 44" to "Character Z". 
 
 **What Windows knows matters**
 
 Usually, Windows receives all incoming keys, and processes them with standard Windows rules.
 
-With Capsicain, this changes. If you REWIRE CAPS MOD9, then the CapsLock key will only trigger combos with MOD9 in the Capsicain ini, but "MOD9" or "CapsLock" is never forwarded to Windows. Your text editor will never know when you press that key.
+With Capsicain, this changes. If you REWIRE CAPS MOD9, then the CapsLock key will only trigger matching MOD9 combos, but "CapsLock" is never forwarded to Windows (because it was rewired), and "MOD9" is never forwarded, because the the virtual MODifiers are capsicain only, Windows does not know them. Your text editor will never know when you press the CapsLock key.
 
-On the other hand, unless there is a matching rule that consumes the key event, Capsicain forwards all regular keys to Windows. Which means that Windows knows when LWIN is down, and this may trigger Windows behaviour (like tapped-LWIN means "open the Start menu").
+On the other hand, if there is no matching rule that consumes the key event, Capsicain forwards all regular keys to Windows. Which means that Windows knows when LWIN is down, and this may trigger Windows behaviour (for example, Windows standard is that tapped-LWIN means "open the Start menu").
 
 If you configure many clever combos with the WIN key, I recommend you rewire it to MOD11 first. I will otherwise predict many open Start menus in your future.
