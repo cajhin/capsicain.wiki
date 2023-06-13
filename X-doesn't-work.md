@@ -67,7 +67,7 @@ The Terminal window can now host many console apps in tabs, therefore apps must 
 
 **Result** capsicain can no longer minimize to tray, and remove the icon from the toolbar.
 
-#### Workaround A
+#### Workaround A: make a shortcut to the old console
 Explicitly start capsicain in the old console host. To do so:
 1. in Explorer, create a shortcut for capsicain.exe (drag&drop the exe with the *right* mouse button to a free area)
 1. right-click the Shortcut > Properties
@@ -75,11 +75,12 @@ Explicitly start capsicain in the old console host. To do so:
 1. Change `Start in:` to `"c:\your\path\capsicain\"`
 1. If you like, `Change Icon` and point to the capsicain.exe
 1. To auto-start on Windows startup, open `shell:startup` and copy the shortcut there 
-I do not recommend this, the new Terminal is nice, and I *want* to run most batch apps there.
 
-#### Workaround B
+#### Workaround B: make the old console the default
 
-Make the old console host the default:
+I do not recommend this; the new Terminal is nice, and I *want* to run most batch apps there.
+
+To make the old console host the default:
 
 Start > Settings > search for 'Terminal Settings' > Terminal > select 'Windows Console Host'
 
