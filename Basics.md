@@ -47,7 +47,7 @@ The actual keypress is not forwarded to Windows.
 
 [ESC] commands will _not_ work when capsicain is turned off.
 
-You can use any other key like F12 instead of SCRLOCK (but careful, using the Enter key will obviously cause trouble).
+You can rewire any other key like F12 to SCRLOCK, if you need an actual ScrLock key.
 
 See [[Keyword: GLOBAL]] for more details.
 
