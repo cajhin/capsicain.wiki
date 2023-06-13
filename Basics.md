@@ -29,15 +29,15 @@ This happens regardless of any other key that may be pressed.
 
 
 ## How to stop capsicain
+Press [ESC]+[0] for hardcoded "Config 0" (which means 'capsicain deactivated').  
+You can press [ESC]+[1] to activate your config_1 again.  
 
-Ways to get your normal keyboard back:
+### Other ways to get your normal keyboard back
 - press [ESC]+Backspace if something is stuck (this will do a soft reset of the keyboard state)
-- press [ESC]+[0] for hardcoded "Config 0" (capsicain disabled).  
-  press [ESC]+[1] to activate your config_1 again.
 - close the capsicain window. Now you have 100% your normal keyboard.
 - press [ESC]+[X] to e**X**it (useful if you are in a game and don't see the desktop)
 
-**Define an 'ON/OFF' key**
+#### Define an 'ON/OFF' key
 
 Put this in your .ini: `GLOBAL capsicainOnOffKey SCRLOCK `
 
