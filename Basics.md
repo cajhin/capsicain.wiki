@@ -81,7 +81,7 @@ GLOBAL StartInTraybar
 (...your config...)
 ```
 
-**If you just want to get the console out of your face:**
+**If you want to start the console minimized to the taskbar instead:**
 
 `GLOBAL StartMinimized`
 
