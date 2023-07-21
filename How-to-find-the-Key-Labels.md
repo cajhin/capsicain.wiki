@@ -4,11 +4,12 @@ The key labels that you use in the capsicain.ini are a bit different from Autoho
 
 On a keyboard with ANSI layout:
 
-![Capsicain key names ANSI](https://gist.github.com/bitoj/83c6749d4ef00a92094cbd08c96b816f/raw/1e0f1186cc7b8ca284016a432d1d1f4fa463516d/capsicain-names-ansi.png)
+![capsicain-names-ansi](https://github.com/cajhin/capsicain/assets/4341926/e2c9feef-c334-4dee-bb3c-22f97ac27aef)
 
 and with ISO layout:
 
-![Capsicain key names ISO](https://gist.github.com/bitoj/83c6749d4ef00a92094cbd08c96b816f/raw/1e0f1186cc7b8ca284016a432d1d1f4fa463516d/capsicain-names-iso.png)
+![capsicain-names-iso](https://github.com/cajhin/capsicain/assets/4341926/8af4aa5c-a6f4-47c8-a04f-034c2b6280f1)
+
 
 For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift key.
 
@@ -18,7 +19,7 @@ For example, `REWIRE BSP RSHF` will turn your backspace key into a right Shift k
 `/ ; ' \ [ ] - = `
 
 If you use an international keyboard layout, this is a bit confusing.  
-For example, Windows translates the [;] key to "Ö" for German language settings - but it is still the [;] key!
+For example, Windows translates the `;` key to `Ö` for German language settings, and German keyboards have a plastic [Ö] keycap - but for the hardware driver, this is still the `;` key!
 
 **Only on ISO (Euro) boards**
 
