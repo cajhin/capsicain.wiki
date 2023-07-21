@@ -48,6 +48,38 @@ then Capsicain will process only the board that sends the first key stroke after
 
 This is useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
 
+## OPTION IncludeDeviceID _searchString_
+This layer is only active, if the current device ID contains the _searchString_.  
+
+### Example
+The device id is shown with the [ESC]+S status command.
+
+My HP laptop keyboard:  
+`keyboard device id: acpi\ven_hpq&dev_8002`
+
+My bluetooth keyboard:  
+`keyboard device id: hid\{00001124-0000-1000-8000-00805f9b34fb}_vid&00020a5c_pid&8502&col01`
+
+capsicain.ini example:  
+```
+[LAYER_2]
+#Layer 2 flips Y and Z only on the HP keyboard
+OPTION IncludeDeviceID ven_hpq  
+REWIRE Y Z
+```
+
+## OPTION ExcludeDeviceID _searchString_
+
+The opposite of IncludeDeviceID; the layer is only active if the device ID does NOT contain the _searchString_.
+
+capsicain.ini example:  
+```
+[LAYER_2]
+#Layer 2 flips Y and Z on all boards except HP keyboards
+OPTION ExcludeDeviceID ven_hpq  
+REWIRE Y Z
+```
+
 ## OPTION DelayForKeySequenceMS {milliseconds} 
 When sending key sequences, sleep {milliseconds} between each keystroke.
 
