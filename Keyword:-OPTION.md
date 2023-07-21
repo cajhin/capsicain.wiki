@@ -83,6 +83,8 @@ REWIRE Y Z
 ## OPTION DelayForKeySequenceMS {milliseconds} 
 When sending key sequences, sleep {milliseconds} between each keystroke.
 
+Default is 5 ms.
+
 Your system may drop keys when they are sent too fast. Doesn't happen on my machines, except on remote desktops and some Linux VMs.
 
 This value can be changed anytime with [ESC] + [,] and [.] keys
