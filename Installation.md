@@ -1,10 +1,10 @@
 # Installation
 
-Prerequisite: Windows 10 or 11, local admin rights
+**Prerequisites**
+- local admin rights to install the Interception driver
+- Windows 7 or higher.
 
-Vista, Win7 and higher should work (? I can't test it),  
-XP does not work.
-
+**Steps**
 1. download the latest capsicain.zip here: https://github.com/cajhin/capsicain/releases 
 2. extract to any folder you like. You can move it anytime; there are no registry entries for Capsicain.  
 3. if it is not in the .zip file, get the Interception installer from here:  
@@ -16,9 +16,13 @@ XP does not work.
 7. reboot
 8. start capsicain.exe
 
-Out of the box this will use the default capsicain.ini. That's my own ini, and it's quite complex.
+**Test it**
 
-To test that it works, press (for example) Alt+J K L for `\{}` or CapsLock+J K L for 'cursor left down right'.
+Out of the box, this will use the default capsicain.ini. That's my own ini, and it's quite complex.
+
+- press (for example) Alt+QWER for `!@#$` or CapsLock+JKL for 'cursor left down right'
+- check that the traybar icon exists, or press `ESC`+`T` to move the app icon to the taskbar
+- To stop capsicain, press `ESC`+`X`
 
 Continue with [Basics](./Basics)
 
