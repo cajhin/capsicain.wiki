@@ -67,6 +67,8 @@ and b) you just can't get away from Qwerty, it's everywhere.
 If I was learning to touch type today, I'd look into the alternatives.  
 Not for any speed improvements, but for the joy of typing in a relaxed rhythm with small finger movements.
 
+//TODO
+
 ### The Enter key
 
 ### The Shift keys
