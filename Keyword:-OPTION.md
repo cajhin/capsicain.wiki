@@ -48,13 +48,13 @@ then Capsicain will process only the board that sends the first key stroke after
 
 This is useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
 
-## OPTION IncludeDeviceID _searchString_
+## OPTION IncludeDeviceID _{searchString}_
 This layer is only active, if the current device ID contains the _searchString_.  
 
 ### Example
 The device id is shown with the [ESC]+S status command.
 
-My HP laptop keyboard:  
+My HP laptop keyboard contains `ven_hpq`:  
 `keyboard device id: acpi\ven_hpq&dev_8002`
 
 My bluetooth keyboard:  
@@ -68,7 +68,7 @@ OPTION IncludeDeviceID ven_hpq
 REWIRE Y Z
 ```
 
-## OPTION ExcludeDeviceID _searchString_
+## OPTION ExcludeDeviceID _{searchString}_
 
 The opposite of IncludeDeviceID; the layer is only active if the device ID does NOT contain the _searchString_.
 
