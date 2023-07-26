@@ -73,9 +73,9 @@ Details: [[Messy Keys (Caps Scroll Num)Lock, Print, Pause, Esc]]
 ## GLOBAL DontProtectConsole (developer feature)
 Allow key combos to stop / freeze capsicain.
 
-For historical reasons, some key combos produce "program freeze/break" signals. 
+For historical reasons, in the DOS console, some key combos produce "program freeze/break" signals. 
 
-When capsicain is in the foreground, it drops those keys so it does not freeze.
+When capsicain (a console app) is in the foreground, it drops those keys so it does not freeze or stop itself.
 
 If you like pain (or debug the pause key in capsicain, same thing really), you can define this Global.
 
