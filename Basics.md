@@ -67,6 +67,9 @@ Capsicain will process only the board that sends the first key stroke (after sta
 
 Useful to have a "debugging" board with standard behavior, or a guest board at your workplace.
 
+You can also define that a layer is only used (not used) for specific hardware IDs. See  
+https://github.com/cajhin/capsicain/wiki/Keyword:-OPTION#option-includedeviceid-searchstring
+
 ## I want to move capsicain to the traybar
 
 Press [ESC]+[T] (for **T**ray)
