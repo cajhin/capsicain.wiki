@@ -62,6 +62,11 @@ The capsicain console is minimized on startup.
 
 Useful when you have a stable config and you don't want to see the console anymore.
 
+## GLOBAL DeactivateWinkeyStartmenu
+By default, if you press and release LWIN, or a key that is rewired to LWIN, then Windows opens the Start menu. This can be annoying, and I found no way to disable that behaviour.
+With this global set, a "Left Shift press+release" is inserted before the LWIN release, which deactivates the start menu.
+
+
 ## GLOBAL DontTranslateMessyKeys (developer feature)
 Do not map certain "multi-scancode" keys to a virtual key internally.  
 Example: key combo Ctrl+Pause actually produces scancodes for Ctrl+Break. By default, capsicain maps this back to Ctrl+Pause, so you don't need to know that the Pause key is schizophrenic.
