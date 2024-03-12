@@ -15,31 +15,31 @@ Each position in the mod string represents one modifier.
 
 **Modifier Positions in the modifier string**
 ```
-┌Invalid
-│┌MOD15
-││┌MOD14
-│││┌MOD13
-││││
-││││ ┌MOD12
-││││ │┌MOD11
-││││ ││┌MOD10
-││││ │││┌MOD9
-││││ ││││ 
-││││ ││││ ┌Right Alt
-││││ ││││ │┌Right Win
-││││ ││││ ││┌Right Control
-││││ ││││ │││┌Right Shift
-││││ ││││ ││││ 
-││││ ││││ ││││ ┌Left Alt
-││││ ││││ ││││ │┌Left Win
-││││ ││││ ││││ ││┌Left Control
-││││ ││││ ││││ │││┌Left Shift
-││││ ││││ ││││ ││││
-[... .... .... ...&]  <- an & in position 1, counted from the right, this means "& LeftShift"
-[... .... .... ..&.]  <- an & in position 2, this means "& LeftControl"
-[... .... .... &...]  <- an & in position 4, counted from the right, this means "& LeftAlt"
-[... .... .... ..&&]  <- this means "& LeftControl & LeftShift"
-[... ...& ..&& ..&&]  <- this means "& MOD9 & RightControl & RightShift & LeftControl & LeftShift"
+ ┌Invalid
+ │┌MOD15
+ ││┌MOD14
+ │││┌MOD13
+ ││││
+ ││││ ┌MOD12
+ ││││ │┌MOD11
+ ││││ ││┌MOD10
+ ││││ │││┌MOD9
+ ││││ ││││ 
+ ││││ ││││ ┌Right Alt
+ ││││ ││││ │┌Right Win
+ ││││ ││││ ││┌Right Control
+ ││││ ││││ │││┌Right Shift
+ ││││ ││││ ││││ 
+ ││││ ││││ ││││ ┌Left Alt
+ ││││ ││││ ││││ │┌Left Win
+ ││││ ││││ ││││ ││┌Left Control
+ ││││ ││││ ││││ │││┌Left Shift
+ ││││ ││││ ││││ ││││
+[.... .... .... ...&]  <- an & in position 1, counted from the right, this means "& LeftShift"
+[.... .... .... ..&.]  <- an & in position 2, this means "& LeftControl"
+[.... .... .... &...]  <- an & in position 4, counted from the right, this means "& LeftAlt"
+[.... .... .... ..&&]  <- this means "& LeftControl & LeftShift"
+[.... ...& ..&& ..&&]  <- this means "& MOD9 & RightControl & RightShift & LeftControl & LeftShift"
 ```
 
 **Modifier State Symbols**
