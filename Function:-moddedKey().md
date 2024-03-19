@@ -24,3 +24,6 @@ Detail: this sends
 Shift+F4 sends Ctrl-Alt-Delete but first releases the shift key
 
 `COMBO F4 [...&] > moddedKey( DEL + &.&. )`
+
+To send a plain key without any modifiers:
+`COMBO F4 [...&] > moddedKey( DEL + . )`
