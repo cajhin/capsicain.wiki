@@ -55,7 +55,9 @@ Tap TAB (press and release without any other key in between) -> TAB down, TAB up
 `REWIRE LALT MOD12 // LALT`
 
 Press LALT -> MOD12 down  
-Tap LALT -> // no action; taps simply result in MOD12 down, MOD12 up and "MOD12-was-tapped state".  
+
+Tap LALT -> // no action; taps simply result in MOD12 down, MOD12 up and "MOD12-was-tapped state" which could alter the following key via a 'tapped' combo. Example: tap LALT, then U for 'cursor up': `COMBO U [T... .... ....] > key(UP)`
+
 Tap-once-then-hold-down LALT -> LALT  
 
 ## Complications
