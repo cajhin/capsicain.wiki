@@ -47,7 +47,7 @@ You can combine deadkeys to 'compose' several keys to one result.
 
 Example: Tap LCTRL, then press F, Y, I  results in "for your info" :
 ```
-COMBO  LCTRL [.... ..T.] > deadkey(F)
+COMBO F [.... ..T.] > deadkey(F)
 COMBO deadkey-F Y [] > deadkey(Y)
 COMBO deadkey-Y I [] > sequence(f_o_r_SPACE_y_o_u_r_SPACE_i_n_f_o)
 ```
