@@ -3,10 +3,11 @@
 Capsicain tracks the state of all real and virtual modifiers.
 
 To define a COMBO rule you must specify for which modifier state the rule applies.  
-To do so, you write a modifier string like [&.&.]
+For example, you can define "if A is pressed while left control and left shift is down, send key 'B'"
 
-Autohotkey does it like "A & LCONTROL & LSHIFT :: B"  
-Capsicain would say "A [&&] > key(B)"
+In Autohotkey, you write "A & LCONTROL & LSHIFT :: B"  
+In Capsicain, you write "A [..&&] > key(B)"
+In this example, [..&&] is the mod string that stands for "LControl and LShift"
 
 AHK style is easier for easy things.  
 Capsicain is easier for difficult things (but you have to understand these mod strings first).
@@ -35,8 +36,8 @@ Each position in the mod string represents one modifier.
  ││││ ││││ ││││ ││┌Left Control
  ││││ ││││ ││││ │││┌Left Shift
  ││││ ││││ ││││ ││││
-[.... .... .... ...&]  <- an & in position 1, counted from the right, this means "& LeftShift"
-[.... .... .... ..&.]  <- an & in position 2, this means "& LeftControl"
+[.... .... .... ...&]  <- an & in position 1, counted from the right, this means "and LeftShift is down"
+[.... .... .... ..&.]  <- an & in position 2, this means "and LeftControl"
 [.... .... .... &...]  <- an & in position 4, counted from the right, this means "& LeftAlt"
 [.... .... .... ..&&]  <- this means "& LeftControl & LeftShift"
 [.... ...& ..&& ..&&]  <- this means "& MOD9 & RightControl & RightShift & LeftControl & LeftShift"
@@ -46,8 +47,8 @@ Each position in the mod string represents one modifier.
 
 You can test modifiers for any of the following states:
 
-        &   AND: the modifier is down  
-        |   OR:  any one or several of the OR modifiers is down  
+        &   AND: the modifier must be down to trigger the combo   
+        |   OR:  any one or several of the OR modifiers is down (useful for "LShift | RShift")  
         ^   NOT: the modifier is up  
         T   Tapped: The modifier was tapped. You can combine as many tapped and pressed modifiers as you want.  
         .   ignore this modifier, dont care about its state
@@ -59,7 +60,7 @@ You can test modifiers for any of the following states:
 modifier string [.... .... .... ..&.] means "Left Control is down, don't care about other modifiers"  
 
 modifier string [&.] means the same. An & in position 2 from the right.  
-Spaces and leading '.' are just for pretty formatting.
+Spaces and leading '.' are just for pretty formatting, because [&.......] is hard to read (modifier 8 = RAlt).  
 
  A [...&]       matches key combo [LeftShift] + key [A].  All other modifiers may or may not be pressed.  
  A [..&.]       matches LeftControl + A  
