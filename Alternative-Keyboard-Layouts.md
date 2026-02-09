@@ -12,7 +12,7 @@ Alpha maps are much nicer and quicker for this task, but the deciding question i
 
 - If you want the Ctrl-C combo to stay where it is, even though DVORAK maps C to J, then you must use an Alpha map, and set `OPTION LcontrolLwinBlocksAlphaMapping`
 - If you want the C to move for Ctrl-C, you could use either method
-- If you want to C to move for your own shortcuts/Combos (MOD9 & C...), then you must use REWIRE
+- If you want the C to move for your own shortcuts/Combos (MOD9 & C...), then you must use REWIRE
 
 Depending on your what you need, you could also rewire C to J, then define a combo for Ctrl+J -> Ctrl+C. Lot of effort if you use many combos. Bit confusing, too.
 
